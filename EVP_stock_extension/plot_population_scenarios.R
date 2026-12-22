@@ -1,4 +1,4 @@
-# Revision 1.3: Savoca Figure 4/5 palette, line weights and typography.
+# Revision 1.4: Savoca Figure 4/5 palette, line weights and typography.
 # Plotting only; simulation outputs are unchanged.
 .population_plots <- function(s, tr, experiment, outdir, recovery=NULL) {
   if (!requireNamespace('ggplot2', quietly=TRUE)) stop('Install ggplot2 first')
@@ -15,8 +15,66 @@
   env_labels <- c(good='Good environment',typical='Typical environment',bad='Bad environment')
   facets <- function(free='fixed') facet_grid(stock~environment,scales=free,labeller=labeller(environment=env_labels))
   risk_scale <- function() scale_fill_gradient(low='#F1F4F7',high='#A52A2A',limits=c(0,1),labels=scales::percent,na.value='grey65',guide=guide_colourbar(barheight=grid::unit(45,'mm')))
+  # Compatibility fallback for the ggplot2 4.0.5 / S7 legend failure.
+  # Build the same heatmap without its native continuous-fill guide, then
+  # draw the colourbar from the trained scale using grid (no new packages).
+  .compat_colourbar <- function(p, sc) {
+    lim <- sc$get_limits()
+    stopifnot(length(lim)==2L, all(is.finite(lim)))
+    ticks <- sc$get_breaks()
+    ticks <- ticks[is.finite(ticks) & ticks>=lim[1] & ticks<=lim[2]]
+    if(!length(ticks)) ticks <- unique(lim)
+    labs <- as.character(sc$get_labels(ticks))
+    pos <- if(diff(lim)==0) rep(.5,length(ticks)) else (ticks-lim[1])/diff(lim)
+    vals <- seq(lim[1],lim[2],length.out=256)
+    colours <- sc$map(vals)
+    title <- p$labels$fill
+    if(is.null(title) || inherits(title,'waiver')) title <- sc$name
+    if(is.null(title) || inherits(title,'waiver')) title <- 'Value'
+    title <- paste(strwrap(as.character(title),width=18),collapse='\n')
+    u <- grid::unit
+    bar_h <- u(45,'mm')
+    bar_y <- u(.5,'npc')
+    tick_y <- bar_y + (pos-.5)*bar_h
+    key <- grid::grobTree(
+      grid::rasterGrob(matrix(rev(colours),ncol=1),x=u(2,'mm'),y=bar_y,
+                       width=u(4,'mm'),height=bar_h,just=c('left','centre'),
+                       interpolate=TRUE),
+      grid::segmentsGrob(x0=u(6,'mm'),x1=u(7.5,'mm'),y0=tick_y,y1=tick_y,
+                         gp=grid::gpar(col='grey35',lwd=.6)),
+      grid::textGrob(labs,x=u(9,'mm'),y=tick_y,just='left',
+                     gp=grid::gpar(fontsize=10,col='grey15')),
+      grid::textGrob(title,x=u(2,'mm'),y=bar_y+bar_h/2+u(4,'mm'),
+                     just=c('left','bottom'),gp=grid::gpar(fontsize=11,fontface='bold'))
+    )
+    g <- ggplotGrob(p+guides(fill='none'))
+    panel <- grepl('^panel',g$layout$name)
+    stopifnot(any(panel))
+    legend_width <- grid::unit.pmax(
+      u(32,'mm'),
+      u(12,'mm')+max(grid::stringWidth(labs)),
+      u(5,'mm')+grid::grobWidth(grid::textGrob(title,gp=grid::gpar(fontsize=11,fontface='bold')))
+    )
+    g <- gtable::gtable_add_cols(g,legend_width,pos=-1)
+    gtable::gtable_add_grob(g,key,t=min(g$layout$t[panel]),
+      b=max(g$layout$b[panel]),l=ncol(g),r=ncol(g),clip='off',name='compat-fill-colourbar')
+  }
   save <- function(p,name,w=12,h=8) {
-    for(ext in c('png','pdf')) ggsave(file.path(outdir,paste0(name,'.',ext)),p,width=w,height=h,dpi=300)
+    # Render once before opening output files, so an error cannot overwrite
+    # a previously valid figure with a failed export.
+    g <- tryCatch(ggplotGrob(p),error=function(e) {
+      msg <- conditionMessage(e)
+      if(!grepl('no applicable method for',msg,fixed=TRUE) ||
+         !grepl('NULL',msg,fixed=TRUE)) stop(e)
+      built <- ggplot_build(p)
+      sc <- built$plot$scales$get_scales('fill')
+      if(is.null(sc) || sc$is_discrete()) stop(e)
+      message('Using compatibility colourbar for ',name,
+              ' (ggplot2 ',packageVersion('ggplot2'),'; S7 ',packageVersion('S7'),')')
+      .compat_colourbar(p,sc)
+    })
+    for(ext in c('png','pdf'))
+      ggsave(file.path(outdir,paste0(name,'.',ext)),g,width=w,height=h,dpi=300,bg='white')
   }
   if(experiment=='catastrophe') {
     # Selected illustrative treatment; full frequency/severity grid in risk plots.

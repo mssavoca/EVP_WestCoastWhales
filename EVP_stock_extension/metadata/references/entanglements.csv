@@ -1,0 +1,672 @@
+time,latitude,longitude,CaseID,Year,Common_Name,Report_County,State,Alive_Dead,Entanglement_Type,Entanglement_Fishery,Entanglement_Fishery_Code,Entanglement_Response,Entanglement_Removed
+UTC,degrees_north,degrees_east,,,km,,,,,,,,
+1982-03-01T00:00:00Z,34.374,-119.463,19820323Er,1982,Gray Whale,Ventura,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1983-12-01T00:00:00Z,33.733,-118.35,19831209Er,1983,Gray Whale,Los Angeles,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1984-02-01T00:00:00Z,33.767,-119.4,19840218Er,1984,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1984-03-01T00:00:00Z,33.71,-118.061,19840321Er,1984,Gray Whale,Orange,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1984-05-01T00:00:00Z,35.442,-120.896,19840504Er,1984,Gray Whale,San Luis Obispo,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1984-12-01T00:00:00Z,34.311,-119.576,19841227Mn_1,1984,Humpback Whale,Santa Barbara,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1984-12-01T00:00:00Z,34.311,-119.576,19841227Mn_2,1984,Humpback Whale,Santa Barbara,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1985-01-01T00:00:00Z,33.333,-117.917,19850104Er,1985,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1985-01-01T00:00:00Z,33.279,-119.292,19850110Er,1985,Gray Whale,Ventura,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-01-01T00:00:00Z,34.071,-119.857,19850114Er,1985,Gray Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1985-01-01T00:00:00Z,33.217,-117.4,19850127Er,1985,Gray Whale,San Diego,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1985-01-01T00:00:00Z,33.877,-119.676,19850128Er,1985,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1985-02-01T00:00:00Z,34.045,-119.136,19850207Er,1985,Gray Whale,Ventura,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-02-01T00:00:00Z,34.833,-120.6,19850211Er,1985,Gray Whale,Santa Barbara,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1985-02-01T00:00:00Z,34.082,-119.401,19850221Er,1985,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+1985-02-01T00:00:00Z,33.672,-118.041,19850223Er,1985,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-03-01T00:00:00Z,33.706,-118.273,19850325Er,1985,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,SR
+1985-03-01T00:00:00Z,33.51,-118.43,19850330Er_2,1985,Gray Whale,Ventura,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1985-03-01T00:00:00Z,34.156,-119.231,19850331Er,1985,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-04-01T00:00:00Z,32.737,-117.256,19850404Er,1985,Gray Whale,San Diego,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1985-04-01T00:00:00Z,32.863,-117.25,19850408Er,1985,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-04-01T00:00:00Z,32.678,-117.189,19850417Er,1985,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1985-04-01T00:00:00Z,40.783,-124.28,19850423Er,1985,Gray Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,Y,F
+1985-05-01T00:00:00Z,37.183,-122.375,19850512Er,1985,Gray Whale,San Mateo,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1985-07-01T00:00:00Z,33.766,-118.286,19850714Er,1985,Gray Whale,Los Angeles,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1986-01-01T00:00:00Z,32.664,-117.25,19860129Er,1986,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1986-02-01T00:00:00Z,34.014,-118.829,19860211Er,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1986-02-01T00:00:00Z,33.992,-118.804,19860224Er,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1986-03-01T00:00:00Z,33.604,-117.933,19860304Er,1986,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+1986-03-01T00:00:00Z,33.659,-118.055,19860310Er,1986,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1986-03-01T00:00:00Z,36.61,-121.88,19860322Er,1986,Gray Whale,Monterey,CA,Alive,Fishery,Net,Nt,N,NA
+1986-03-01T00:00:00Z,34.404,-119.683,19860331Er,1986,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,"Y,unauthorized",F
+1986-04-01T00:00:00Z,34.245,-120.116,19860401Er,1986,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",F
+1986-04-01T00:00:00Z,33.185,-117.398,19860402Er_1,1986,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,F
+1986-04-01T00:00:00Z,34.403,-119.678,19860402Er_2,1986,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,"Y, unauthorized",F
+1986-04-01T00:00:00Z,34.245,-120.116,19860410Er,1986,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",F
+1986-04-01T00:00:00Z,33.746,-118.154,19860425Er_1,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1986-04-01T00:00:00Z,34.018,-118.786,19860425Er_2,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1986-04-01T00:00:00Z,33.034,-117.305,19860427Er_1,1986,Gray Whale,San Diego,CA,Alive,Fishery,Net,Nt,N,NA
+1986-04-01T00:00:00Z,34.438,-120.073,19860427Er_2,1986,Gray Whale,Santa Barbara,CA,Alive,Fishery,Net,Nt,N,NA
+1986-04-01T00:00:00Z,34.438,-120.073,19860427Er_3,1986,Gray Whale,Santa Barbara,CA,Alive,Fishery,Net,Nt,N,NA
+1986-12-01T00:00:00Z,33.702,-118.262,19861228Er,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1986-12-01T00:00:00Z,33.703,-118.289,19861231Er,1986,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1987-01-01T00:00:00Z,33.722,-118.425,19870106Er,1987,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1987-01-01T00:00:00Z,33.795,-118.423,19870122Er,1987,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1987-01-01T00:00:00Z,33.783,-118.417,19870129Er,1987,Gray Whale,Los Angeles,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1987-02-01T00:00:00Z,34.024,-118.849,19870205Er,1987,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1987-03-01T00:00:00Z,33.604,-117.933,19870305Er,1987,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+1987-04-01T00:00:00Z,33.185,-117.398,19870402Er,1987,Gray Whale,San Diego,CA,Alive,Fishery,Net,Nt,N,NA
+1987-04-01T00:00:00Z,34.19,-119.24,19870405Er,1987,Gray Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,N,NA
+1987-04-01T00:00:00Z,33.185,-117.398,19870406Er,1987,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1987-04-01T00:00:00Z,33.992,-118.804,19870410Er,1987,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1987-04-01T00:00:00Z,33.133,-117.333,19870417Er,1987,Gray Whale,San Diego,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1987-08-01T00:00:00Z,32.851,-117.525,19870812Er,1987,Gray Whale,San Diego,CA,Alive,Fishery,Net,Nt,Y,P
+1987-11-01T00:00:00Z,32.632,-117.333,19871119Er,1987,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1988-01-01T00:00:00Z,33.713,-118.134,19880116Er,1988,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+1988-01-01T00:00:00Z,32.728,-117.274,19880128Er,1988,Gray Whale,San Diego,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+1988-03-01T00:00:00Z,32.616,-117.2,19880310Er,1988,Gray Whale,San Diego,CA,Alive,Fishery,Net,Nt,N,NA
+1988-03-01T00:00:00Z,33.695,-118.204,19880316Er_2,1988,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1988-03-01T00:00:00Z,33.662,-118.249,19880317Er,1988,Gray Whale,Los Angeles,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1988-03-01T00:00:00Z,33.741,-118.415,19880318Er_2,1988,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1988-03-01T00:00:00Z,33.701,-118.14,19880319Er,1988,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,F
+1988-03-01T00:00:00Z,33.596,-118.141,19880322Er,1988,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1988-09-01T00:00:00Z,39.2,-123.767,19880901Pm,1988,Sperm Whale,Monterey,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1988-10-01T00:00:00Z,33.7169,-118.135,19881022Er,1988,Gray Whale,Los Angeles,CA,Alive,Fishery,Net,Nt,Y,P
+1988-12-01T00:00:00Z,39.203,-123.769,19881208Pm,1988,Sperm Whale,Mendocino,CA,Dead,Fishery,Gillnet,Gn,N,NA
+1989-01-01T00:00:00Z,34.0,-119.0,19890121Er,1989,Gray Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1989-02-01T00:00:00Z,39.3,-123.8,19890212Uu,1989,Unidentified Whale,Mendocino,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1989-03-01T00:00:00Z,33.447,-117.739,19890314Er,1989,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1989-03-01T00:00:00Z,33.0,-117.3,19890322Er,1989,Gray Whale,Orange,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1989-04-01T00:00:00Z,33.767,-118.566,19890411Er,1989,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+1989-05-01T00:00:00Z,33.701,-118.161,19890504Er,1989,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,"Y,unauthorized",F
+1990-02-01T00:00:00Z,33.517,-117.76,19900215Er,1990,Gray Whale,Orange,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1990-02-01T00:00:00Z,34.405,-119.681,19900216Er,1990,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,Y,N
+1990-03-01T00:00:00Z,34.395,-119.739,19900327Er,1990,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,"Y, unauthorized",N
+1990-04-01T00:00:00Z,33.726,-118.148,19900407Er,1990,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1990-05-01T00:00:00Z,36.95,-122.017,19900520Er,1990,Gray Whale,Santa Cruz,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1991-01-01T00:00:00Z,38.29,-123.086,19910102Er,1991,Gray Whale,Sonoma,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1991-03-01T00:00:00Z,34.24,-119.409,19910310Er,1991,Gray Whale,Ventura,CA,Alive,Fishery,Net,Nt,N,NA
+1991-03-01T00:00:00Z,35.5,-121.083,19910331Pm,1991,Sperm Whale,San Luis Obispo,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1991-09-01T00:00:00Z,33.754,-118.417,19910924Er,1991,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,F
+1991-12-01T00:00:00Z,38.15,-122.967,19911230Er,1991,Gray Whale,Marin,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1992-02-01T00:00:00Z,32.667,-117.333,19920226Er,1992,Gray Whale,San Diego,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1992-03-01T00:00:00Z,33.033,-117.283,19920305Er,1992,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+1992-03-01T00:00:00Z,34.383,-119.65,19920328Er,1992,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1992-11-01T00:00:00Z,36.535,-122.706,19921113Pm_1,1992,Sperm Whale,Monterey,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y,unauthorized",F
+1992-11-01T00:00:00Z,36.536,-122.707,19921113Pm_2,1992,Sperm Whale,Monterey,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",F
+1992-11-01T00:00:00Z,36.537,-122.708,19921113Pm_3,1992,Sperm Whale,Monterey,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",F
+1992-12-01T00:00:00Z,34.0,-120.0,19921224Pm,1992,Sperm Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1993-02-01T00:00:00Z,33.725,-118.441,19930206Er,1993,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,F
+1993-07-01T00:00:00Z,34.246,-119.385,19930704Mn,1993,Humpback Whale,Ventura,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1993-10-01T00:00:00Z,36.539,-122.4291,19931026Pm,1993,Sperm Whale,Monterey,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1993-12-01T00:00:00Z,32.46,-120.0,19931220Pm_1,1993,Sperm Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y,unauthorized",F
+1993-12-01T00:00:00Z,32.46,-120.0,19931220Pm_2,1993,Sperm Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,N,F-SR
+1994-03-01T00:00:00Z,36.95,-122.01,19940305Uu,1994,Unidentified Whale,Santa Cruz,CA,Alive,Fishery,Net,Nt,N,NA
+1994-03-01T00:00:00Z,33.604,-117.933,19940321Er,1994,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+1994-04-01T00:00:00Z,38.809,-123.606,19940403Er,1994,Gray Whale,Mendocino,CA,Alive,Fishery,Gillnet,Gn,N,N
+1994-06-01T00:00:00Z,32.758,-117.277,19940604Ba,1994,Minke Whale,San Diego,CA,Alive,Fishery,Net,Nt,N,NA
+1994-08-01T00:00:00Z,32.667,-117.718,19940820Mn,1994,Humpback Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,N,NA
+1994-08-01T00:00:00Z,35.189,-121.131,19940824Ba,1994,Minke Whale,San Luis Obispo,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1994-09-01T00:00:00Z,42.0,-124.25,19940911Er,1994,Gray Whale,Del Norte,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1995-03-01T00:00:00Z,34.014,-118.829,19950306Er,1995,Gray Whale,Los Angeles,CA,Alive,Fishery,"Lobster commercial, CA",Lb,Y,F
+1995-03-01T00:00:00Z,34.41,-119.597,19950310Er,1995,Gray Whale,Santa Barbara,CA,Dead,Fishery,Net,Nt,Dead,Dead
+1995-04-01T00:00:00Z,47.551,-124.359,19950408Er,1995,Gray Whale,Jefferson,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1995-04-01T00:00:00Z,34.393,-119.746,19950413Er,1995,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,F-SR
+1995-11-01T00:00:00Z,35.74,-122.83,19951102Oo,1995,Killer Whale,Monterey,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1996-04-01T00:00:00Z,41.65,-124.2,19960401Er,1996,Gray Whale,Del Norte,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1996-04-01T00:00:00Z,33.635,-118.105,19960402Er,1996,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+1996-04-01T00:00:00Z,34.407,-119.626,19960405Er,1996,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1996-04-01T00:00:00Z,34.417,-119.617,19960427Er_1,1996,Gray Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1996-04-01T00:00:00Z,34.433,-119.667,19960427Er_2,1996,Gray Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1996-05-01T00:00:00Z,40.85,-124.183,19960502Er,1996,Gray Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,Y,F
+1996-06-01T00:00:00Z,32.239,-118.535,19960621Ba,1996,Minke Whale,San Diego,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1996-12-01T00:00:00Z,36.64,-122.99,19961210Pm,1996,Sperm Whale,Monterey,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",N
+1997-04-01T00:00:00Z,34.417,-119.935,19970407Er,1997,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,N
+1997-04-01T00:00:00Z,41.12,-124.178,19970414Er,1997,Gray Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,N,NA
+1997-05-01T00:00:00Z,34.083,-119.366,19970509Er,1997,Gray Whale,Ventura,CA,Alive,Fishery,Gillnet,Gn,Y,F
+1997-05-01T00:00:00Z,34.75,-120.616,19970524Er,1997,Gray Whale,Santa Barbara,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+1997-07-01T00:00:00Z,33.383,-118.15,19970702Uu,1997,Unidentified Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+1997-07-01T00:00:00Z,37.463,-122.455,19970710Mn,1997,Humpback Whale,San Mateo,CA,Alive,Fishery,"Salmon troller commercial, CA",St,N,NA
+1998-01-01T00:00:00Z,32.486,-117.658,19980122Er,1998,Gray Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",F
+1998-02-01T00:00:00Z,33.568,-118.392,19980228Er,1998,Gray Whale,Los Angeles,CA,Alive,Fishery,Net,Nt,N,NA
+1998-03-01T00:00:00Z,33.613,-118.266,19980318Er,1998,Gray Whale,Los Angeles,CA,Alive,Fishery,Net,Nt,"Y, unauthorized",P
+1998-10-01T00:00:00Z,36.73,-122.183,19981001Mn,1998,Humpback Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,Y,N
+1998-10-01T00:00:00Z,38.308,-123.178,19981012Mn,1998,Humpback Whale,San Mateo,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,P
+1998-10-01T00:00:00Z,33.705,-118.246,19981023Er,1998,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,P
+1998-11-01T00:00:00Z,36.547,-123.195,19981117Pm,1998,Sperm Whale,Monterey,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1998-11-01T00:00:00Z,32.758,-117.288,19981130Er,1998,Gray Whale,San Diego,CA,Alive,Fishery,"Lobster commercial, CA",Lb,Y,F
+1999-01-01T00:00:00Z,32.47,-117.975,19990111Er,1999,Gray Whale,San Diego,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1999-03-01T00:00:00Z,33.736,-118.392,19990304Er,1999,Gray Whale,Los Angeles,CA,Alive,Fishery,Net,Nt,N,NA
+1999-03-01T00:00:00Z,33.8,-118.44,19990314Er,1999,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+1999-06-01T00:00:00Z,34.117,-119.383,19990624Er,1999,Gray Whale,Ventura,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1999-07-01T00:00:00Z,46.51,-124.7,19990715Er,1999,Gray Whale,Grays Harbor,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+1999-07-01T00:00:00Z,36.23,-121.82,19990718Mn_1,1999,Humpback Whale,Monterey,CA,Alive,Fishery,Net,Nt,N,NA
+1999-07-01T00:00:00Z,36.23,-121.82,19990718Mn_2,1999,Humpback Whale,Monterey,CA,Alive,Fishery,Net,Nt,N,NA
+1999-08-01T00:00:00Z,41.711,-124.175,19990805Er,1999,Gray Whale,Del Norte,CA,Alive,Unknown,Unidentified,Un,Y,F
+1999-08-01T00:00:00Z,41.738,-124.21,19990807Er,1999,Gray Whale,Del Norte,CA,Alive,Unknown,Unidentified,Un,Y,F
+1999-11-01T00:00:00Z,31.884,-118.285,19991129Ba,1999,Minke Whale,Los Angeles,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,N,NA
+1999-11-01T00:00:00Z,32.517,-118.768,19991129Bp,1999,Fin Whale,Los Angeles,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+1999-11-01T00:00:00Z,33.301,-120.917,19991129Mn,1999,Humpback Whale,Ventura,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",F
+2000-02-01T00:00:00Z,32.67,-117.229,20000201Er,2000,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2000-03-01T00:00:00Z,33.383,-117.617,20000316Er,2000,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2000-03-01T00:00:00Z,33.992,-118.804,20000327Er,2000,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2000-03-01T00:00:00Z,33.71,-118.224,20000330Er,2000,Gray Whale,Los Angeles,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+2000-04-01T00:00:00Z,33.72,-118.08,20000404Er,2000,Gray Whale,Santa Barbara,CA,Dead,Fishery,"Rock crab commercial, CA",Rc,Dead,Dead
+2000-06-01T00:00:00Z,36.953,-121.91,20000610Er,2000,Gray Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,N,NA
+2000-07-01T00:00:00Z,36.717,-121.998,20000707Mn,2000,Humpback Whale,Monterey,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2000-08-01T00:00:00Z,35.083,-120.7,20000830Mn,2000,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,Y,P
+2000-11-01T00:00:00Z,36.795,-121.792,20001118Mn,2000,Humpback Whale,Monterey,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2001-09-01T00:00:00Z,37.783,-122.567,20010923Mn,2001,Humpback Whale,Marin,CA,Alive,Unknown,Unidentified,Un,Y,N
+2002-04-01T00:00:00Z,34.407,-119.906,20020424Er,2002,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2002-05-01T00:00:00Z,33.737,-118.416,20020514Er,2002,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2002-08-01T00:00:00Z,46.3,-124.03,20020803Er,2002,Gray Whale,Grays Harbor,WA,Dead,Fishery,Net,Nt,Dead,Dead
+2003-01-01T00:00:00Z,35.41,-121.118,20030131Er,2003,Gray Whale,San Luis Obispo,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2003-03-01T00:00:00Z,33.367,-117.633,20030325Er,2003,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2003-03-01T00:00:00Z,36.66,-121.883,20030329Mn,2003,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2003-04-01T00:00:00Z,45.39,-123.967,20030420Er,2003,Gray Whale,Tillamook,OR,Dead,Fishery,"Dungeness crab commercial, OR",Dcc,Dead,Dead
+2003-05-01T00:00:00Z,47.97,-122.344,20030518Er,2003,Gray Whale,Island,WA,Alive,Unknown,Unidentified,Un,Y,F
+2003-05-01T00:00:00Z,34.167,-120.017,20030527Mn,2003,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2003-07-01T00:00:00Z,47.07,-124.177,20030710Er,2003,Gray Whale,Grays Harbor,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2003-08-01T00:00:00Z,37.684,-122.934,20030831Mn,2003,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2003-11-01T00:00:00Z,40.569,-124.383,20031124Mn,2003,Humpback Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,N,NA
+2003-11-01T00:00:00Z,41.71,-124.175,20031128Mn,2003,Humpback Whale,Del Norte,CA,Alive,Unknown,Unidentified,Un,N,NA
+2004-01-01T00:00:00Z,32.867,-117.3,20040117Er,2004,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2004-03-01T00:00:00Z,37.491,-122.513,20040324Er,2004,Gray Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,Y,N
+2004-04-01T00:00:00Z,45.48,-124.006,20040412Er,2004,Gray Whale,Tillamook,OR,Alive,Unknown,Unidentified,Un,N,NA
+2004-05-01T00:00:00Z,47.355,-124.355,20040514Er,2004,Gray Whale,Grays Harbor,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2004-05-01T00:00:00Z,36.58,-121.98,20040523Mn,2004,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2004-05-01T00:00:00Z,47.069,-124.182,20040529Er,2004,Gray Whale,Grays Harbor,WA,Alive,Unknown,Unidentified,Un,N,NA
+2004-08-01T00:00:00Z,32.664,-117.25,20040813Er,2004,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2004-08-01T00:00:00Z,35.36,-120.87,20040822Mn,2004,Humpback Whale,San Luis Obispo,CA,Alive,Fishery,Net,Nt,N,NA
+2004-11-01T00:00:00Z,32.635,-118.352,20041115Mn,2004,Humpback Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y, unauthorized",P
+2005-01-01T00:00:00Z,33.1,-118.767,20050101Er,2005,Gray Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y,unauthorized",N
+2005-01-01T00:00:00Z,34.0,-120.383,20050118Uu,2005,Unidentified Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2005-02-01T00:00:00Z,44.77,-124.08,20050221Er,2005,Gray Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2005-02-01T00:00:00Z,33.67,-118.188,20050226Er,2005,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,"Y,unauthorized",P
+2005-04-01T00:00:00Z,46.81,-124.1,20050426Er,2005,Gray Whale,Grays Harbor,WA,Alive,Unknown,Unidentified,Un,Dead,Dead
+2005-07-01T00:00:00Z,43.46,-124.277,20050706Er,2005,Gray Whale,Coos,OR,Dead,Unknown,Unidentified,Un,Dead,Dead
+2005-08-01T00:00:00Z,34.05,-119.95,20050812Mn,2005,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2005-08-01T00:00:00Z,48.133,-125.35,20050825Er,2005,Gray Whale,Clallam,WA,Alive,Fishery,"Salmon troller commercial, WA",St,N,SR
+2005-09-01T00:00:00Z,36.8,-121.797,20050924Mn,2005,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,N
+2005-12-01T00:00:00Z,37.999,-122.887,20051211Mn,2005,Humpback Whale,San Francisco,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2006-04-01T00:00:00Z,34.1,-119.396,20060422Mn,2006,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2006-04-01T00:00:00Z,45.337,-124.005,20060423Er,2006,Gray Whale,Tillamook,OR,Alive,Fishery,Net,Nt,N,NA
+2006-05-01T00:00:00Z,43.574,-124.228,20060514Er,2006,Gray Whale,Coos,OR,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Dead,Dead
+2006-05-01T00:00:00Z,43.264,-124.408,20060520Mn,2006,Humpback Whale,Coos,OR,Dead,Fishery,"Dungeness crab commercial, state unknown",Dcc,Dead,Dead
+2006-05-01T00:00:00Z,47.076,-124.178,20060527Er,2006,Gray Whale,Grays Harbor,WA,Dead,Fishery,"Dungeness crab commercial, WA",Dcc,Dead,Dead
+2006-06-01T00:00:00Z,33.467,-117.783,20060616Mn,2006,Humpback Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2006-08-01T00:00:00Z,36.574,-122.044,20060831Mn,2006,Humpback Whale,Monterey,CA,Alive,Fishery,"Sablefish pot commercial, state unknown",Sb,Y,F
+2006-11-01T00:00:00Z,47.985,-122.22,20061108Bp,2006,Fin Whale,Snohomish,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2007-01-01T00:00:00Z,44.423,-124.136,20070114Er,2007,Gray Whale,Lincoln,OR,Alive,Fishery,Gillnet,Gn,"Y,unauthorized",F
+2007-04-01T00:00:00Z,33.781,-118.439,20070402Er,2007,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+2007-04-01T00:00:00Z,44.641,-124.154,20070420Er,2007,Gray Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,Y,P
+2007-05-01T00:00:00Z,33.43,-117.708,20070510Mn,2007,Humpback Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2007-06-01T00:00:00Z,37.0,-122.21,20070614Uu,2007,Unidentified Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,N,NA
+2007-06-01T00:00:00Z,36.75,-121.84,20070627Er,2007,Gray Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2007-07-01T00:00:00Z,47.616,-122.386,20070726Er,2007,Gray Whale,King,WA,Alive,Fishery,Gillnet,Gn,Y,N
+2007-08-01T00:00:00Z,44.81,-124.065,20070816Mn,2007,Humpback Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,Dead,Dead
+2007-10-01T00:00:00Z,37.568,-122.623,20071013Uu,2007,Unidentified Whale,Grays Harbor,WA,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,N,SR
+2007-10-01T00:00:00Z,37.533,-123.683,20071016Mn,2007,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2007-10-01T00:00:00Z,37.783,-123.25,20071029Mn,2007,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2008-04-01T00:00:00Z,40.65,-124.57,20080412Er,2008,Gray Whale,Humboldt,CA,Alive,Fishery,"King crab commercial, AK",Kk,Y,P
+2008-05-01T00:00:00Z,36.382,-121.934,20080510Mn,2008,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2008-05-01T00:00:00Z,49.097,-125.918,20080518Mn,2008,Humpback Whale,Canada,BC,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,N
+2008-05-01T00:00:00Z,49.13,-125.91,20080531Mn,2008,Humpback Whale,Canada,BC,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2008-07-01T00:00:00Z,48.27,-124.295,20080705Mn,2008,Humpback Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,Y,N
+2008-08-01T00:00:00Z,37.615,-122.5,20080826Uu,2008,Unidentified Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,Y,N
+2008-09-01T00:00:00Z,34.27,-119.293,20080901Uu,2008,Unidentified Whale,Ventura,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,SR
+2009-01-01T00:00:00Z,33.566,-118.283,20090113Bp,2009,Fin Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2009-01-01T00:00:00Z,32.5,-118.05,20090118Mn,2009,Humpback Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y,unauthorized",P
+2009-01-01T00:00:00Z,32.617,-117.283,20090131Er,2009,Gray Whale,San Diego,CA,Alive,Fishery,"Lobster commercial, CA",Lb,Y,F
+2009-03-01T00:00:00Z,33.722,-118.114,20090325Er,2009,Gray Whale,Orange,CA,Alive,Fishery,Net,Nt,N,NA
+2009-06-01T00:00:00Z,33.096,-118.592,20090608Bp,2009,Fin Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+2009-06-01T00:00:00Z,48.38,-124.609,20090624Er,2009,Gray Whale,Clallam,WA,Alive,Fishery,Gillnet,Gn,N,P-SR
+2009-07-01T00:00:00Z,41.05,-124.16,20090721Er,2009,Gray Whale,Humboldt,CA,Alive,Fishery,Net,Nt,N,NA
+2009-10-01T00:00:00Z,34.764,-120.792,20091001Mn,2009,Humpback Whale,Santa Barbara,CA,Alive,Fishery,Net,Nt,N,NA
+2010-03-01T00:00:00Z,32.66,-117.247,20100305Er,2010,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+2010-04-01T00:00:00Z,37.87,-122.417,20100407Er,2010,Gray Whale,Marin,CA,Alive,Unknown,Unidentified,Un,N,NA
+2010-04-01T00:00:00Z,36.64,-121.93,20100416Ba,2010,Minke Whale,Monterey,CA,Alive,Fishery,Net,Nt,N,NA
+2010-04-01T00:00:00Z,46.13,-123.955,20100416Er,2010,Gray Whale,Clatsop,OR,Dead,Unknown,Unidentified,Un,Dead,Dead
+2010-05-01T00:00:00Z,44.777,-124.163,20100507Er,2010,Gray Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,Y,N
+2010-05-01T00:00:00Z,33.455,-117.69,20100511Er,2010,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,F
+2010-05-01T00:00:00Z,47.675,-124.468,20100513Mn,2010,Humpback Whale,Jefferson,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2010-08-01T00:00:00Z,36.553,-121.935,20100801Mn,2010,Humpback Whale,Monterey,CA,Alive,Fishery,Net,Nt,N,NA
+2010-08-01T00:00:00Z,44.523,-124.365,20100816Mn,2010,Humpback Whale,Lincoln,OR,Dead,Fishery,"Dungeness crab commercial, OR/WA",Dcc,Dead,Dead
+2010-08-01T00:00:00Z,39.126,-123.744,20100817Er,2010,Gray Whale,Mendocino,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,F
+2010-08-01T00:00:00Z,39.1,-123.717,20100817Mn,2010,Humpback Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,N,NA
+2010-08-01T00:00:00Z,40.79,-124.47,20100823Mn,2010,Humpback Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,N,NA
+2010-08-01T00:00:00Z,36.75,-121.95,20100824Mn,2010,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2010-12-01T00:00:00Z,31.9555,-119.601,20101205Pm_1,2010,Sperm Whale,San Diego,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+2010-12-01T00:00:00Z,31.9555,-119.601,20101205Pm_2,2010,Sperm Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, CA",DGN,"Y,unauthorized",N
+2011-05-01T00:00:00Z,36.704,-122.007,20110510Mn,2011,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2011-07-01T00:00:00Z,35.17,-120.748,20110713Er,2011,Gray Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,SR
+2011-07-01T00:00:00Z,37.524,-122.757,20110716Mn,2011,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2011-07-01T00:00:00Z,38.319,-123.769,20110731Bp,2011,Fin Whale,Marin,CA,Alive,Unknown,Unidentified,Un,N,NA
+2011-08-01T00:00:00Z,46.87362,-124.54088,20110814Mn,2011,Humpback Whale,Grays Harbor,WA,Alive,Unknown,Unidentified,Un,N,NA
+2011-08-01T00:00:00Z,47.945,-122.314,20110820Mn,2011,Humpback Whale,Snohomish,WA,Alive,Unknown,Unidentified,Un,N,NA
+2011-08-01T00:00:00Z,37.521,-122.735,20110825Er,2011,Gray Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2011-08-01T00:00:00Z,48.685,-123.3149,20110825Mn,2011,Humpback Whale,San Juan,WA,Alive,Fishery,"Dungeness crab recreational, WA",Dcr,Y,N
+2011-12-01T00:00:00Z,32.765,-117.836,20111218Ba,2011,Minke Whale,Unknown,CA,Alive,Fishery,"Drift Gillnet, state unknown",DGN,"Y,unauthorized",F
+2012-03-01T00:00:00Z,33.457,-117.69,20120324Er,2012,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,F
+2012-03-01T00:00:00Z,33.597,-117.901,20120328Er,2012,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,F
+2012-04-01T00:00:00Z,33.54,-117.788,20120417Er,2012,Gray Whale,Orange,CA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2012-04-01T00:00:00Z,39.5563,-123.76783,20120428Er,2012,Gray Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,Y,N
+2012-05-01T00:00:00Z,36.791,-121.939,20120505Er,2012,Gray Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2012-05-01T00:00:00Z,40.768,-124.243,20120508Er,2012,Gray Whale,Humboldt,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2012-05-01T00:00:00Z,38.269,-122.987,20120511Er,2012,Gray Whale,Marin,CA,Alive,Fishery,"Dungeness crab commercial, CA/OR",Dcc,Y,F
+2012-05-01T00:00:00Z,36.55,-121.9,20120513Er,2012,Gray Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2012-05-01T00:00:00Z,36.703,-121.958,20120513Mn,2012,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2012-05-01T00:00:00Z,42.423,-124.4655,20120519Er,2012,Gray Whale,Curry,OR,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,"Y,unauthorized",P
+2012-06-01T00:00:00Z,36.61,-121.886,20120608Mn,2012,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2012-07-01T00:00:00Z,45.434334,-124.14083,20120712Mn,2012,Humpback Whale,Tillamook,OR,Alive,Unknown,Unidentified,Un,"Y,unauthorized",P
+2012-08-01T00:00:00Z,33.723,-118.337,20120831Er,2012,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,F
+2012-10-01T00:00:00Z,39.516,-123.782,20121013Er,2012,Gray Whale,Mendocino,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2013-03-01T00:00:00Z,48.2905,-124.8361,20130308Er,2013,Gray Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,N,NA
+2013-03-01T00:00:00Z,33.659,-118.255,20130328Er,2013,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,N
+2013-04-01T00:00:00Z,34.344,-119.788,20130413Er,2013,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,Y,N
+2013-04-01T00:00:00Z,37.779,-122.517,20130418Er,2013,Gray Whale,San Francisco,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,SR
+2013-06-01T00:00:00Z,40.617,-124.328,20130625Er_1,2013,Gray Whale,Humboldt,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+2013-06-01T00:00:00Z,38.001,-123.012,20130625Er_2,2013,Gray Whale,Marin,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2013-06-01T00:00:00Z,42.943,-124.497,20130627Er,2013,Gray Whale,Curry,OR,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2013-07-01T00:00:00Z,38.038,-122.994,20130716Er,2013,Gray Whale,Marin,CA,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2013-08-01T00:00:00Z,42.833,-124.7,20130823Uu,2013,Unidentified Whale,Curry,OR,Alive,Fishery,Net,Nt,N,NA
+2013-09-01T00:00:00Z,48.36616,-124.5566,20130904Er,2013,Gray Whale,Clallam,WA,Alive,Fishery,"Dungeness crab commercial, tribal WA",Dcc,Y,F
+2013-10-01T00:00:00Z,33.552,-120.795,20131023Er,2013,Gray Whale,San Diego,CA,Dead,Fishery,"Drift Gillnet, CA",DGN,Dead,Dead
+2014-01-01T00:00:00Z,36.58,-121.979,20140105Er,2014,Gray Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2014-03-01T00:00:00Z,45.334,-124.083,20140304Uu,2014,Unidentified Whale,Tillamook,OR,Alive,Unknown,Unidentified,Un,"Y,unauthorized",N
+2014-04-01T00:00:00Z,36.798,-121.931,20140427Mn,2014,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2014-05-01T00:00:00Z,36.798,-121.931,20140501Mn,2014,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2014-05-01T00:00:00Z,46.943,-124.283,20140506Mn_2,2014,Humpback Whale,Grays Harbor,WA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,F
+2014-05-01T00:00:00Z,42.523,-124.411,20140527Er,2014,Gray Whale,Curry,OR,Alive,Unknown,Unidentified,Un,N,NA
+2014-05-01T00:00:00Z,44.762,-124.073,20140528Er,2014,Gray Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,Y,N
+2014-06-01T00:00:00Z,32.8526,-118.536,20140605Mn_1,2014,Humpback Whale,Los Angeles,CA,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2014-06-01T00:00:00Z,34.105,-119.61,20140605Mn_2,2014,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,F
+2014-07-01T00:00:00Z,33.209,-117.461,20140719Mn,2014,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",N
+2014-07-01T00:00:00Z,33.2086,-117.461,20140724Er,2014,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,F
+2014-08-01T00:00:00Z,36.7166,-122.35,20140828Mn,2014,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,Y,SR
+2014-09-01T00:00:00Z,33.715,-118.152,20140902Er,2014,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,P
+2014-09-01T00:00:00Z,33.128,-117.523,20140911Er,2014,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2014-09-01T00:00:00Z,36.795,-121.842,20140912Mn,2014,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2014-09-01T00:00:00Z,36.795,-121.842,20140913Mn,2014,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,P
+2014-09-01T00:00:00Z,44.504,-124.545,20140919Mn,2014,Humpback Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,N,NA
+2014-09-01T00:00:00Z,36.791,-121.831,20140920Mn_1,2014,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,F
+2014-09-01T00:00:00Z,47.836,-125.021,20140920Mn_2,2014,Humpback Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,N,NA
+2014-09-01T00:00:00Z,36.791,-122.021,20140921Mn,2014,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,N
+2014-10-01T00:00:00Z,45.865,-124.705,20141011Mn,2014,Humpback Whale,Lincoln,OR,Dead,Fishery,"Sablefish pot commercial, OR",Sb,Dead,Dead
+2014-10-01T00:00:00Z,36.717,-122.35,20141024Mn,2014,Humpback Whale,Monterey,CA,Alive,Other,Other,Ot,Y,F
+2014-11-01T00:00:00Z,36.7166,-122.35,20141111Mn,2014,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-01-01T00:00:00Z,36.744,-121.874,20150108Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-01-01T00:00:00Z,36.755,-121.87,20150119Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2015-02-01T00:00:00Z,33.777,-118.47,20150202Er,2015,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2015-02-01T00:00:00Z,33.454,-117.731,20150207Bp,2015,Fin Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-02-01T00:00:00Z,36.809,-121.864,20150216Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-02-01T00:00:00Z,36.803,-121.833,20150217Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab recreational, CA",Dcr,Y,N
+2015-02-01T00:00:00Z,34.456,-120.641,20150226Er,2015,Gray Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-03-01T00:00:00Z,34.143,-119.2,20150301Uu,2015,Unidentified Whale,Ventura,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2015-03-01T00:00:00Z,33.372,-117.644,20150307Er,2015,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-03-01T00:00:00Z,35.75,-121.417,20150311Er,2015,Gray Whale,San Luis Obispo,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2015-03-01T00:00:00Z,33.439,-117.696,20150316Er,2015,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,P
+2015-03-01T00:00:00Z,48.105,-122.679,20150319Er,2015,Gray Whale,Jefferson,WA,Alive,Unknown,Unidentified,Un,N,NA
+2015-03-01T00:00:00Z,23.05336,-109.51882,20150323Mn,2015,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2015-03-01T00:00:00Z,36.935,-121.972,20150326Mn,2015,Humpback Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-04-01T00:00:00Z,39.519,-123.78,20150417Oo,2015,Killer Whale,Mendocino,CA,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2015-05-01T00:00:00Z,36.588,-122.037,20150503Uu,2015,Unidentified Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-05-01T00:00:00Z,39.429,-123.829,20150509Uu,2015,Unidentified Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",N
+2015-05-01T00:00:00Z,36.809,-121.813,20150514Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,SR
+2015-05-01T00:00:00Z,34.225,-119.824,20150516Mn,2015,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2015-05-01T00:00:00Z,42.063,-124.275,20150521Er,2015,Gray Whale,Curry,OR,Alive,Unknown,Unidentified,Un,N,NA
+2015-05-01T00:00:00Z,33.439,-117.696,20150528Mn,2015,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-05-01T00:00:00Z,33.967,-119.016,20150528Uu,2015,Unidentified Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2015-06-01T00:00:00Z,36.645,-121.913,20150609Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,SR
+2015-06-01T00:00:00Z,36.943,-122.013,20150621Mn,2015,Humpback Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-06-01T00:00:00Z,36.977,-122.192,20150625Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,SR
+2015-06-01T00:00:00Z,42.7052,-125.417,20150627Mn,2015,Humpback Whale,Canada,BC,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2015-07-01T00:00:00Z,36.796,-121.816,20150703Mn,2015,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,P
+2015-07-01T00:00:00Z,47.962,-124.835,20150707Mn,2015,Humpback Whale,Clallam,WA,Alive,Fishery,Net,Nt,Y,NA
+2015-07-01T00:00:00Z,39.556,-124.09,20150712Mn,2015,Humpback Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-07-01T00:00:00Z,39.43,-123.831,20150713Mn,2015,Humpback Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-07-01T00:00:00Z,36.796,-121.835,20150719Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-07-01T00:00:00Z,33.661,-118.097,20150730Er,2015,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2015-08-01T00:00:00Z,36.798,-121.813,20150810Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-08-01T00:00:00Z,48.375,-124.608,20150815Er,2015,Gray Whale,Clallam,WA,Alive,Fishery,Gillnet,Gn,Y,P
+2015-08-01T00:00:00Z,33.618,-118.219,20150825Uu,2015,Unidentified Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-08-01T00:00:00Z,34.001,-119.448,20150826Mn,2015,Humpback Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-08-01T00:00:00Z,34.437,-120.327,20150827Uu,2015,Unidentified Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,N
+2015-09-01T00:00:00Z,33.58,-118.31,20150904Bm,2015,Blue Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-09-01T00:00:00Z,33.583,-118.6,20150910Mn,2015,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",N
+2015-09-01T00:00:00Z,36.796,-121.866,20150914Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-09-01T00:00:00Z,33.394,-118.319,20150925Mn,2015,Humpback Whale,Los Angeles,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,N,F
+2015-09-01T00:00:00Z,33.366,-117.671,20150926Mn,2015,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-09-01T00:00:00Z,34.043,-119.019,20150927Mn,2015,Humpback Whale,Ventura,CA,Alive,Fishery,Net,Nt,N,NA
+2015-09-01T00:00:00Z,33.541,-118.139,20150929Mn,2015,Humpback Whale,Orange,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2015-10-01T00:00:00Z,33.435,-117.712,20151009Bp,2015,Fin Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-10-01T00:00:00Z,33.706,-118.249,20151017Mn,2015,Humpback Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2015-10-01T00:00:00Z,36.795,-121.853,20151023Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-10-01T00:00:00Z,32.912,-117.358,20151025Mn,2015,Humpback Whale,San Diego,CA,Alive,Fishery,"Spiny lobster commercial, CA",Lb,Y,F
+2015-11-01T00:00:00Z,32.776,-117.259,20151107Mn,2015,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2015-11-01T00:00:00Z,37.708,-123.043,20151107Uu,2015,Unidentified Whale,Marin,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-11-01T00:00:00Z,36.703,-121.991,20151108Mn,2015,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-11-01T00:00:00Z,34.141,-119.871,20151121Uu,2015,Unidentified Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2015-12-01T00:00:00Z,33.254,-117.469,20151221Er,2015,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,NA
+2016-01-01T00:00:00Z,37.583,-123.70003,20160127Mn,2016,Humpback Whale,Marin,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-02-01T00:00:00Z,33.7085,-118.3808,20160204Mn,2016,Humpback Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-02-01T00:00:00Z,33.4429,-117.6999,20160205Er,2016,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-02-01T00:00:00Z,32.8695,-117.7515,20160221Mn,2016,Humpback Whale,San Diego,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,F
+2016-03-01T00:00:00Z,33.4216,-117.7256,20160304Mn,2016,Humpback Whale,Orange,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,F-SR
+2016-04-01T00:00:00Z,36.645,-121.911,20160405Oo,2016,Killer Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F-SR
+2016-04-01T00:00:00Z,36.8171,-121.833,20160411Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-04-01T00:00:00Z,36.815,-121.86,20160416Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-04-01T00:00:00Z,36.8116,-121.9567,20160418Mn,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-04-01T00:00:00Z,36.803,-121.874,20160420Mn_1,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-04-01T00:00:00Z,41.36,-124.4975,20160420Mn_2,2016,Humpback Whale,Humboldt,CA,Alive,Fishery,"Sablefish pot commercial, state unknown",Sb,"Y,unauthorized",P
+2016-04-01T00:00:00Z,36.75,-121.95,20160420Mn_3,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2016-04-01T00:00:00Z,33.4478,-117.686,20160421Er,2016,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-04-01T00:00:00Z,33.6087,-117.938,20160422Er,2016,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-05-01T00:00:00Z,36.638,-121.986,20160508Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F-SR
+2016-05-01T00:00:00Z,36.724,-121.9598,20160510Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2016-05-01T00:00:00Z,36.8183,-121.956,20160512Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2016-05-01T00:00:00Z,37.2714,-122.4141,20160515Unk,2016,Unidentified Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-05-01T00:00:00Z,44.3133,-124.9316,20160517Mn_2,2016,Humpback Whale,Lincoln,OR,Alive,Fishery,"Sablefish pot commercial, OR",Sb,"Y,unauthorized",P
+2016-05-01T00:00:00Z,36.86,-121.9625,20160522Mn_1,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-05-01T00:00:00Z,36.872,-121.975,20160522Mn_2,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-05-01T00:00:00Z,37.425,-122.558,20160527Mn,2016,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-06-01T00:00:00Z,34.1384,-119.9292,20160601Mn_1,2016,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-06-01T00:00:00Z,38.2718,-123.0973,20160601Mn_2,2016,Humpback Whale,Sonoma,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2016-06-01T00:00:00Z,36.754,-121.918,20160602Mn,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-06-01T00:00:00Z,36.833,-121.99,20160604Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-06-01T00:00:00Z,36.747,-121.952,20160609Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2016-06-01T00:00:00Z,48.8627,-125.3458,20160612Mn_2,2016,Humpback Whale,Canada,BC,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2016-06-01T00:00:00Z,36.68,-121.925,20160617Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-06-01T00:00:00Z,37.68,-122.56,20160624Mn,2016,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-06-01T00:00:00Z,32.6467,-117.91593,20160626Bm,2016,Blue Whale,San Diego,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2016-07-01T00:00:00Z,36.763,-122.022,20160705Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-07-01T00:00:00Z,33.8273,-118.879,20160714Bm,2016,Blue Whale,Los Angeles,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2016-08-01T00:00:00Z,35.1103,-120.653,20160801Mn,2016,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,33.6025,-117.952,20160806Mn,2016,Humpback Whale,Orange,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-08-01T00:00:00Z,36.805,-121.946,20160809Mn,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2016-08-01T00:00:00Z,36.8737,-122.125,20160812Mn,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,36.6617,-121.8875,20160816Mn_1,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2016-08-01T00:00:00Z,37.77,-122.869,20160816Mn_2,2016,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,35.3597,-120.9251,20160824Mn_1,2016,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,36.73,-121.926,20160824Mn_2,2016,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2016-08-01T00:00:00Z,37.7542,-122.9135,20160827Mn,2016,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,36.702,-122.001,20160828Bm,2016,Blue Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,36.741,-122.0,20160828Mn_1,2016,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-08-01T00:00:00Z,36.6693,-121.933,20160828Mn_2,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-09-01T00:00:00Z,37.5115,-122.805,20160917Mn,2016,Humpback Whale,San Mateo,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,N,NA
+2016-09-01T00:00:00Z,37.97,-123.092,20160925Mn,2016,Humpback Whale,Marin,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-09-01T00:00:00Z,37.951,-123.31,20160926Mn,2016,Humpback Whale,Marin,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-10-01T00:00:00Z,37.6423,-122.82135,20161009Mn,2016,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-10-01T00:00:00Z,33.57,-117.998,20161012Mn,2016,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,N
+2016-10-01T00:00:00Z,33.48998,-118.213356,20161021Mn_2,2016,Humpback Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2016-10-01T00:00:00Z,36.645,-121.8942,20161026Mn,2016,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,F-SR
+2016-11-01T00:00:00Z,22.85177,-109.9063,20161126Mn,2016,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2016-12-01T00:00:00Z,38.3535,-123.1105,20161203Mn,2016,Humpback Whale,Sonoma,CA,Alive,Unknown,Unidentified,Un,N,NA
+2016-12-01T00:00:00Z,38.296,-123.0517,20161208Mn,2016,Humpback Whale,Sonoma,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,"Y, unauthorized",F
+2016-12-01T00:00:00Z,22.7086,-109.8712,20161213Mn,2016,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,"Y,unauthorized",N
+2017-01-01T00:00:00Z,21.522,-105.2859,20170106Mn,2017,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab recreational, CA",Dcr,Y,F
+2017-01-01T00:00:00Z,33.7653,-118.4452,20170128Er,2017,Gray Whale,Los Angeles,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2017-03-01T00:00:00Z,33.182,-117.466,20170312Er,2017,Gray Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-03-01T00:00:00Z,33.448,-117.7077,20170319Er_1,2017,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2017-03-01T00:00:00Z,33.571,-117.909,20170328Er,2017,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2017-04-01T00:00:00Z,33.4586,-117.7154,20170401Er,2017,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,Y,N
+2017-04-01T00:00:00Z,33.404,-117.6247,20170415Er,2017,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+2017-04-01T00:00:00Z,33.75,-118.428,20170416Er,2017,Gray Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-04-01T00:00:00Z,36.72,-122.022,20170417Mn,2017,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2017-04-01T00:00:00Z,35.663,-121.287,20170419Er,2017,Gray Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-04-01T00:00:00Z,33.614,-117.95,20170421Er,2017,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-04-01T00:00:00Z,46.268,-124.01,20170428Er,2017,Gray Whale,Pacific,WA,Dead,Fishery,"Dungeness crab commercial, WA",Dcc,Dead,Dead
+2017-06-01T00:00:00Z,37.7417,-122.9135,20170610Bm,2017,Blue Whale,San Francisco,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,SR
+2017-06-01T00:00:00Z,36.754,-121.823,20170617Mn,2017,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-06-01T00:00:00Z,36.8262,-122.0024,20170618Mn,2017,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2017-06-01T00:00:00Z,36.8016,-121.8156,20170623Mn,2017,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2017-07-01T00:00:00Z,47.05611,-124.18916,20170702Mn,2017,Humpback Whale,Grays Harbor,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,N
+2017-07-01T00:00:00Z,41.6073,-124.4142,20170713Mn,2017,Humpback Whale,Humboldt,CA,Alive,Fishery,"Sablefish pot commercial, CA and Coonstripe shrimp commercial, CA",Sb,Y,F
+2017-07-01T00:00:00Z,32.6582,-117.4164,20170723Mn,2017,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-08-01T00:00:00Z,32.6833,-117.34,20170819Bm,2017,Blue Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,"Y, unauthorized",P
+2017-08-01T00:00:00Z,36.75,-122.966,20170823Mn_1,2017,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-08-01T00:00:00Z,43.1833,-125.1333,20170823Mn_2,2017,Humpback Whale,Coos,OR,Alive,Unknown,Unidentified,Un,N,NA
+2017-09-01T00:00:00Z,32.8217,-117.3303,20170903Mn,2017,Humpback Whale,San Diego,CA,Alive,Fishery,"Dungeness crab commercial, tribal WA",Dcc,"Y,unauthorized",P
+2017-09-01T00:00:00Z,33.56,-118.057,20170920Mn,2017,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-09-01T00:00:00Z,37.64231,-123.079,20170923Bm,2017,Blue Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-10-01T00:00:00Z,36.79,-121.87167,20171002Mn,2017,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2017-10-01T00:00:00Z,48.64307,-123.221,20171006Mn,2017,Humpback Whale,San Juan,WA,Alive,Fishery,Net,Nt,N,NA
+2017-11-01T00:00:00Z,34.20708,-119.2541,20171108Er,2017,Gray Whale,Ventura,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2017-11-01T00:00:00Z,36.72991,-121.8577,20171125Mn,2017,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,F-SR
+2017-12-01T00:00:00Z,36.5915,-121.9659,20171206Mn,2017,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2017-12-01T00:00:00Z,33.5743,-117.8428,20171211Er,2017,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+2017-12-01T00:00:00Z,20.722,-105.427,20171229Mn,2017,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,N
+2018-02-01T00:00:00Z,33.4295,-117.705,20180221Er_1,2018,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-02-01T00:00:00Z,36.3071,-121.903,20180221Er_2,2018,Gray Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-03-01T00:00:00Z,34.0007,-118.8095,20180303Er,2018,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2018-04-01T00:00:00Z,46.6221,-124.0719,20180413Er_1,2018,Gray Whale,Snohomish,WA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,P
+2018-04-01T00:00:00Z,47.9492,-122.3042,20180413Er_2,2018,Gray Whale,Pacific,WA,Dead,Fishery,"Dungeness crab commercial, WA",Dcc,Dead,Dead
+2018-04-01T00:00:00Z,32.69167,-117.2717,20180415Er,2018,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2018-04-01T00:00:00Z,33.43076,-117.7078,20180424Er,2018,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2018-04-01T00:00:00Z,47.0387,-124.264,20180429Mn,2018,Humpback Whale,Grays Harbor,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,"Y, unauthorized",P
+2018-05-01T00:00:00Z,47.66056,-124.9244,20180508Er,2018,Gray Whale,Clallam,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,"P, Died later"
+2018-05-01T00:00:00Z,36.7733,-122.6469,20180513Mn,2018,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-05-01T00:00:00Z,35.3208,-120.9192,20180514Mn,2018,Humpback Whale,Morro Bay,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-05-01T00:00:00Z,36.1686,-121.7003,20180516Mn,2018,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-05-01T00:00:00Z,47.0063,-124.1773,20180517Mn,2018,Humpback Whale,Grays Harbor,WA,Dead,Fishery,"Dungeness crab commercial, WA and tribal",Dcc,Dead,Dead
+2018-05-01T00:00:00Z,36.83655,-122.1198,20180523Mn,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2018-05-01T00:00:00Z,34.12018,-119.7567,20180524Bp,2018,Fin Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-05-01T00:00:00Z,48.24667,-125.1344,20180527Er,2018,Gray Whale,Grays Harbor,WA,Alive,Unknown,Unidentified,Un,N,NA
+2018-05-01T00:00:00Z,36.6427,-121.9389,20180527Mn,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,Y,N
+2018-06-01T00:00:00Z,44.7433,-124.195,20180606Er,2018,Gray Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,N,NA
+2018-06-01T00:00:00Z,37.6177,-122.498,20180629Mn,2018,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-07-01T00:00:00Z,33.8507,-118.4189,20180702Mn,2018,Humpback Whale,Los Angeles,CA,Dead,Fishery,Gillnet,Gn,Dead,Dead
+2018-07-01T00:00:00Z,47.338,-124.3632,20180707Mn,2018,Humpback Whale,Grays Harbor,WA,Alive,Unknown,Unidentified,Un,N,NA
+2018-07-01T00:00:00Z,36.645,-121.983,20180712Mn,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2018-07-01T00:00:00Z,39.4902,-123.805,20180715Mn,2018,Humpback Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-07-01T00:00:00Z,23.22779,-106.45146,20180718Mn,2018,Humpback Whale,Mexico,MX,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2018-07-01T00:00:00Z,48.323,-124.1379,20180728Mn,2018,Humpback Whale,Clallam,WA,Alive,Fishery,"Gillnet tribal, WA",Gn,"Y, unauthorized",P
+2018-07-01T00:00:00Z,43.6521,-124.5073,20180730Mn,2018,Humpback Whale,Douglas,OR,Alive,Unknown,Unidentified,Un,Y,N
+2018-08-01T00:00:00Z,48.3133,-123.567,20180803Mn,2018,Humpback Whale,Clallam,WA,Alive,Fishery,Net,Nt,N,NA
+2018-08-01T00:00:00Z,40.79967,-124.3745,20180805Mn,2018,Humpback Whale,Humboldt,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2018-08-01T00:00:00Z,46.81275,-124.1439,20180806Mn,2018,Humpback Whale,Grays Harbor,WA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2018-08-01T00:00:00Z,33.10162,-117.3498,20180811Mn_1,2018,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2018-08-01T00:00:00Z,48.3462,-124.2583,20180811Mn_2,2018,Humpback Whale,Clallam,WA,Alive,Fishery,"Gillnet tribal, WA",Gn,N,"F, Died next day"
+2018-08-01T00:00:00Z,48.4407,-124.7422,20180812Mn,2018,Humpback Whale,Clallam,WA,Alive,Fishery,"Gillnet tribal, WA",Gn,Y,N
+2018-08-01T00:00:00Z,37.64337,-123.0196,20180826Mn,2018,Humpback Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-09-01T00:00:00Z,36.6715,-121.8475,20180904Mn,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn recreational, CA",Spr,Y,F-SR
+2018-09-01T00:00:00Z,46.0667,-124.6667,20180917Mn,2018,Humpback Whale,Clatsop,OR,Alive,Unknown,Unidentified,Un,N,NA
+2018-09-01T00:00:00Z,32.5889,-117.8531,20180921Mn,2018,Humpback Whale,San Diego,CA,Dead,Fishery,"Dungeness crab commercial, CA",Dcc,Dead,Dead
+2018-09-01T00:00:00Z,35.37,-120.96,20180927Mn,2018,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,"Y, unauthorized",P
+2018-09-01T00:00:00Z,36.785,-122.0417,20180929Mn,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2018-09-01T00:00:00Z,35.3326,-121.3303,20180930Mn_2,2018,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-10-01T00:00:00Z,36.5716,-122.0339,20181012Mn_1,2018,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,"Y, unauthorized",P
+2018-10-01T00:00:00Z,37.4179,-122.4978,20181012Mn_2,2018,Humpback Whale,San Mateo,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,N,P
+2018-10-01T00:00:00Z,40.01373,-124.0607,20181015Mn,2018,Humpback Whale,Mendocino,CA,Alive,Unknown,Unidentified,Un,N,NA
+2018-11-01T00:00:00Z,36.68,-121.8767,20181104Mn,2018,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2018-11-01T00:00:00Z,32.77333,-117.2717,20181117Mn,2018,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2018-12-01T00:00:00Z,37.94278,-122.8036,20181203Mn,2018,Humpback Whale,Marin,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2019-03-01T00:00:00Z,44.798,-124.1598,20190324Er,2019,Gray Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,N,NA
+2019-03-01T00:00:00Z,34.114,-119.3024,20190324Mn,2019,Humpback Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-04-01T00:00:00Z,33.384,-118.8337,20190403Er,2019,Gray Whale,Los Angeles,CA,Dead,Unknown,Unidentified,Un,Dead,Dead
+2019-04-01T00:00:00Z,33.46667,-117.7258,20190414Er,2019,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,NA
+2019-04-01T00:00:00Z,25.9286,-111.352,20190414Mn,2019,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,F
+2019-04-01T00:00:00Z,33.44886,-117.6749,20190420Er_1,2019,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,P
+2019-05-01T00:00:00Z,35.3398,-120.9412,20190504Er,2019,Gray Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-05-01T00:00:00Z,34.3928,-120.1217,20190505Mn,2019,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-06-01T00:00:00Z,48.14295,-122.3653,20190603Er,2019,Gray Whale,Snohomish,WA,Alive,Other,Other,Ot,N,F-SR
+2019-06-01T00:00:00Z,42.1733,-124.3659,20190612Er,2019,Gray Whale,Curry,OR,Dead,Fishery,"Dungeness crab commercial, state unknown",Dcc,N,NA
+2019-06-01T00:00:00Z,48.4735,-124.9043,20190629Mn,2019,Humpback Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,N,NA
+2019-07-01T00:00:00Z,37.9547,-123.4684,20190709Mn,2019,Humpback Whale,Marin,CA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2019-08-01T00:00:00Z,36.674,-121.868,20190801Mn,2019,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2019-08-01T00:00:00Z,37.3878,-122.9494,20190803Ba,2019,Minke Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-08-01T00:00:00Z,36.6846,-121.8497,20190806Mn,2019,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-08-01T00:00:00Z,33.85612,-119.9262,20190807Mn,2019,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2019-08-01T00:00:00Z,48.39,-124.793,20190808Mn,2019,Humpback Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,Y,P
+2019-08-01T00:00:00Z,36.641,-121.91,20190812Mn,2019,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-08-01T00:00:00Z,36.681,-121.8656,20190815Mn,2019,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,"Y,unauthorized",P
+2019-09-01T00:00:00Z,44.76289,-124.0736,20190906Er,2019,Gray Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,N,NA
+2019-09-01T00:00:00Z,44.8045,-124.071,20190913Er,2019,Gray Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,N,NA
+2019-10-01T00:00:00Z,32.75,-118.416,20191002Mn,2019,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,NA
+2019-10-01T00:00:00Z,40.808,-124.2,20191023Mn,2019,Humpback Whale,Humboldt,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,"F, euthanized"
+2019-11-01T00:00:00Z,32.85293,-117.2834,20191121Mn,2019,Humpback Whale,San Diego,CA,Alive,Fishery,"Dungeness crab, unknown, and rock crab commercial, CA",DccRc,Y,P
+2019-12-01T00:00:00Z,36.9073,-121.9962,20191204Mn,2019,Humpback Whale,Santa Cruz,CA,Alive,Unknown,Unidentified,Un,Y,N
+2019-12-01T00:00:00Z,36.883,-122.0433,20191209Mn,2019,Humpback Whale,Santa Cruz,CA,Alive,Fishery,"Dungeness crab recreational, CA",Dcr,Y,F
+2020-01-01T00:00:00Z,34.0725,-119.316666,20200112Er,2020,Gray Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,N,N
+2020-01-01T00:00:00Z,33.173145,-117.43372,20200120Er,2020,Gray Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,N
+2020-02-01T00:00:00Z,32.454,-117.283,20200214Mn,2020,Humpback Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2020-02-01T00:00:00Z,36.651585,-122.024086,20200228Mn,2020,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,N
+2020-04-01T00:00:00Z,33.960033,-119.54453,20200413Mn,2020,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,P
+2020-04-01T00:00:00Z,33.246517,-118.097565,20200415Mn,2020,Humpback Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,N,N
+2020-04-01T00:00:00Z,48.1433,-123.2667,20200424Er,2020,Gray Whale,Clallam,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,F
+2020-05-01T00:00:00Z,36.808,-121.7984,20200516Mn,2020,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,F
+2020-06-01T00:00:00Z,38.0022,-123.0114,20200613Mn,2020,Humpback Whale,Marin,CA,Dead,Fishery,"Dungeness crab commercial, OR",Dcc,Dead,N
+2020-07-01T00:00:00Z,36.873333,-122.081665,20200703Mn,2020,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2020-07-01T00:00:00Z,45.262,-124.302,20200730Mn,2020,Humpback Whale,Lincoln,OR,Dead,Unknown,Unidentified,Un,Dead,N
+2020-08-01T00:00:00Z,48.38167,-124.61,20200806Er,2020,Gray Whale,Clallam,WA,Dead,Fishery,"Gillnet tribal, WA",Gn,Dead,N
+2020-08-01T00:00:00Z,38.7563,-123.5289,20200807Er,2020,Gray Whale,San Francisco,CA,Alive,Unknown,Unidentified,Un,Y,N
+2020-08-01T00:00:00Z,48.343334,-124.38,20200831Mn,2020,Humpback Whale,Clallam,WA,Alive,Unknown,Unidentified,Un,N,N
+2020-10-01T00:00:00Z,34.036167,-119.69984,20201001Pm,2020,Sperm Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,Y,N
+2020-10-01T00:00:00Z,36.7204,-122.061714,20201013Mn,2020,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,SR
+2020-11-01T00:00:00Z,33.39755,-117.70873,20201118Er,2020,Gray Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,N
+2021-01-01T00:00:00Z,32.285,-118.4633,20210128Mn,2021,Humpback Whale,San Diego,CA,Alive,Fishery,"Drift Gillnet, state unknown",DGN,"Y, unauthorized",P
+2021-04-01T00:00:00Z,34.15967,-119.3555,20210403Mn,2021,Humpback Whale,Ventura,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-04-01T00:00:00Z,41.054,-124.151,20210409Er,2021,Gray Whale,Humboldt,CA,Alive,Unidentified,Unidentified,Un,Y,SR
+2021-04-01T00:00:00Z,37.7962,-122.538,20210414Er,2021,Gray Whale,San Francisco,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-04-01T00:00:00Z,31.1564,-117.457,20210416Ba,2021,Minke Whale,San Diego,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,F
+2021-04-01T00:00:00Z,33.409,-117.641,20210419Er,2021,Gray Whale,Orange,CA,Alive,Unidentified,Unidentified,Un,Y,P
+2021-05-01T00:00:00Z,34.4951,-120.7034,20210513Mn,2021,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,U
+2021-06-01T00:00:00Z,34.111,-119.923,20210603Mn,2021,Humpback Whale,Santa Barbara,CA,Alive,Fishery,"Experimental Commercial Box crab, CA",Ebc,Y,N
+2021-06-01T00:00:00Z,47.9883,-122.33,20210604Oo,2021,Killer Whale,Island,WA,Alive,Unidentified,Unidentified,Un,N,SR
+2021-06-01T00:00:00Z,47.905,-124.659,20210608Er,2021,Gray Whale,Clallam,WA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-06-01T00:00:00Z,22.6319,-109.9088,20210609Mn,2021,Humpback Whale,Mexico,Mx,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y- mexico,N
+2021-06-01T00:00:00Z,34.0095,-119.4028,20210620Mn,2021,Humpback Whale,Ventura,CA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,N
+2021-06-01T00:00:00Z,47.1738,-124.6378,20210624Mn,2021,Humpback Whale,Grays Harbor,WA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-06-01T00:00:00Z,43.312,-124.59,20210630Mn,2021,Humpback Whale,Coos,OR,Alive,Unidentified,"Dungeness crab commercial, state unknown",Dcc,Y,P
+2021-07-01T00:00:00Z,32.6636,-117.245,20210713Mn,2021,Humpback Whale,San Diego,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-07-01T00:00:00Z,33.3965,-117.697,20210716Bp,2021,Fin Whale,Orange,CA,Alive,Unidentified,Unidentified,Un,N,N
+2021-08-01T00:00:00Z,34.2361,-119.8397,20210828Mn,2021,Humpback Whale,Santa Barbara,CA,Alive,Unidentified,Unidentified,Un,N,N
+2021-09-01T00:00:00Z,35.41178,-120.89785,20210906Mn,2021,Humpback Whale,San Luis Obispo,CA,Alive,Unidentified,Recreational hook and line,Hl,N,N
+2021-10-01T00:00:00Z,32.4573,-119.702,20211017Mn,2021,Humpback Whale,San Diego,CA,Alive,Fishery,"Spiny lobster commercial, CA",Lb,Y-unauthorized,P
+2021-11-01T00:00:00Z,33.25,-117.983,20211103Mn,2021,Humpback Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,N
+2021-11-01T00:00:00Z,43.35818,-124.3456,20211111Un,2021,Unidentified Whale,Coos,OR,Alive,Unidentified,Unidentified,Un,N,N
+2021-11-01T00:00:00Z,41.0517,-124.1404,20211115Un,2021,Unidentified Whale,Humboldt,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-11-01T00:00:00Z,24.5413,-112.214,20211129Mn,2021,Humpback Whale,Mexico,Mx,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,P
+2021-12-01T00:00:00Z,48.74216,-123.05583,20211203Mn,2021,Humpback Whale,San Juan,WA,Alive,Unidentified,Unidentified,Un,Y,N
+2021-12-01T00:00:00Z,21.02764,-105.9036,20211207Mn,2021,Humpback Whale,Mexico,Mx,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,N,N
+2021-12-01T00:00:00Z,48.1054,-122.768,20211213Oo,2021,Killer Whale,San Diego,WA,Alive,Unidentified,Unidentified,Un,N,N
+2021-12-01T00:00:00Z,32.7283,-119.0167,20211212Mn,2021,Humpback Whale,Jefferson,CA,Alive,Fishery,"Drift Gillnet, state unknown",DGN,Y-fishermen,F
+2022-01-01T00:00:00Z,33.74786,-118.42368,20220103Er,2022,Gray Whale,Los Angeles,CA,Alive,Unidentified,Unidentified,Un,N,N
+2022-01-01T00:00:00Z,32.71616,-117.2856,20220120Er_1,2022,Gray Whale,San Diego,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-01-01T00:00:00Z,32.71616,-117.2856,20220120Er_2,2022,Gray Whale,San Diego,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-01-01T00:00:00Z,36.58116,-122.0858,20220127Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,N,N
+2022-02-01T00:00:00Z,22.751,-109.7978,20220213Mn,2022,Humpback Whale,MX,Mexico,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,"Y, unauthorized",P
+2022-03-01T00:00:00Z,37.527,-122.606,20220311Mn,2022,Humpback Whale,San Mateo,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2022-03-01T00:00:00Z,36.8316,-121.885,20220319Mn,2022,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P-SR
+2022-03-01T00:00:00Z,36.9173,-122.01967,20220321Mn,2022,Humpback Whale,Santa Cruz,CA,Alive,Unidentified,Unidentified,Un,N,N
+2022-03-01T00:00:00Z,34.1169,-119.3346,20220322Er,2022,Gray Whale,Ventura,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-03-01T00:00:00Z,36.791668,-121.88,20220328Mn,2022,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2022-04-01T00:00:00Z,34.313435,-119.6593,20220405Er,2022,Gray Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,F
+2022-04-01T00:00:00Z,41.079884,-124.15584,20220410Er,2022,Gray Whale,Humboldt,CA,Dead,Unidentified,Unidentified,Un,N,N
+2022-05-01T00:00:00Z,36.6466,-121.9666,20220520Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-05-01T00:00:00Z,36.783,-121.8183,20220526Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,SR
+2022-06-01T00:00:00Z,44.6517,-124.5877,20220626Oo,2022,Killer Whale,Lincoln,OR,Dead,Fishery,Unknown Dungeness crab,Dc,N,Y
+2022-07-01T00:00:00Z,41.0883,-124.24825,20220703Mn,2022,Humpback Whale,Humboldt,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2022-07-01T00:00:00Z,36.6733,-122.96833,20220724Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,SR
+2022-08-01T00:00:00Z,45.28667,-123.97436,20220801Er,2022,Gray Whale,Tillamook,OR,Alive,Unidentified,Unidentified,Un,N,SR
+2022-08-01T00:00:00Z,44.80946,-124.0672,20220803Er,2022,Gray Whale,Lincoln,OR,Alive,Fishery,Monofilament line,Mono,N,SR
+2022-08-01T00:00:00Z,57.4999,-134.56769,20220818Er,2022,Gray Whale,Hoonah-Angoon,AK,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,"Y, unauthorized"
+2022-08-01T00:00:00Z,36.2166,-121.905,20220830Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-09-01T00:00:00Z,48.13673,-122.36931,20220905Er,2022,Gray Whale,Snohomish,WA,Alive,Fishery,Monofilament,Mono,N,N
+2022-09-01T00:00:00Z,36.7346,-121.977,20220909Mn,2022,Humpback Whale,Monterey,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2022-09-01T00:00:00Z,36.61055,-122.06063,20220910Mn,2022,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,N
+2022-10-01T00:00:00Z,33.10359,-117.3305,20220925Mn,2022,Humpback Whale,San Diego,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,F
+2022-10-01T00:00:00Z,33.4481,-117.6786,20221008Mn,2022,Humpback Whale,Orange,CA,Alive,Unidentified,Unidentified,Un,Y,P
+2022-10-01T00:00:00Z,36.7955,-121.98067,20221010Mn,2022,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-10-01T00:00:00Z,33.7166,-118.333,20221031Bp,2022,Fin Whale,Los Angeles,CA,Alive,Unidentified,Unidentified,Un,N,N
+2022-11-01T00:00:00Z,36.9333,-122.1183,20221125Mn,2022,Humpback Whale,Santa Cruz,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2022-12-01T00:00:00Z,20.6314,-105.44567,20221205Mn,2022,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,F
+2023-03-01T00:00:00Z,32.719032,-117.281364,20230309Er,2023,Gray Whale,San Diego,CA,Alive,Unidentified,Unidentified,Un,N,N
+2023-03-01T00:00:00Z,33.723244,-118.37775,20230312Er,2023,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet,Gn,N,N
+2023-03-01T00:00:00Z,32.6589,-117.35192,20230324Er,2023,Gray Whale,San Diego,CA,Dead,Unidentified,Unidentified,Un,Y,N
+2023-04-01T00:00:00Z,37.6843,-122.17948,20230407Er,2023,Gray Whale,San Francisco,CA,Dead,Unidentified,Unidentified,Un,N,N
+2023-04-01T00:00:00Z,39.91685,-124.048,20230416Er,2023,Gray Whale,Humboldt,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2023-04-01T00:00:00Z,36.7851,-121.8375,20230417Mn,2023,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,P-SR
+2023-04-01T00:00:00Z,36.8653,-122.05835,20230420Mn,2023,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2023-04-01T00:00:00Z,36.8058,-121.807,20230424Mn,2023,Humpback Whale,Monterey,CA,Alive,Fishery,"Spot prawn commercial, CA",Sp,Y,P
+2023-05-01T00:00:00Z,45.80933,-124.00867,20230512Er,2023,Gray Whale,Clatsop,OR,Alive,Unidentified,Unidentified,Un,Y,N
+2023-05-01T00:00:00Z,36.84807,-121.8825,20230512Mn,2023,Humpback Whale,Monterey,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2023-05-01T00:00:00Z,22.828,-109.93,20230523Er,2023,Gray Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2023-06-01T00:00:00Z,33.985516,-119.58528,20230602Mn,2023,Humpback Whale,Santa Barbara,CA,Alive,Unidentified,Unidentified,Un,N,N
+2023-06-01T00:00:00Z,37.8505,-122.4583,20230609Er,2023,Gray Whale,San Francisco,CA,Alive,Unidentified,Unidentified,Un,N,N
+2023-06-01T00:00:00Z,36.80733,-121.83233,20230611Mn,2023,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,P
+2023-06-01T00:00:00Z,48.0816,-122.4576,20230614Oo,2023,Killer Whale,Island,WA,Alive,Fishery,"Dungeness crab commercial, tribal WA",Dcc,Y,SR
+2023-06-01T00:00:00Z,32.4807,-117.3624,20230629Mn,2023,Humpback Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,N
+2023-07-01T00:00:00Z,48.116,-122.5072,20230705Oo,2023,Killer Whale,Island,WA,Alive,Fishery,"Dungeness crab recreational, WA",Dcr,Y,SR
+2023-07-01T00:00:00Z,44.81,-124.0747,20230712Mn,2023,Humpback Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,N,N
+2023-07-01T00:00:00Z,46.28433,-124.6464,20230717Mn,2023,Humpback Whale,Pacific,WA,Alive,Fishery,Halibut longline + Sablefish pot,Sb/Hll,Y,N
+2023-07-01T00:00:00Z,36.79833,-121.9117,20230719Mn,2023,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2023-08-01T00:00:00Z,36.7043,-121.9859,20230819Mn,2023,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2023-08-01T00:00:00Z,43.80833,-124.602,20230822Mn,2023,Humpback Whale,Coos,OR,Alive,Fishery,Groundfish trawl,Gt,"Y, unauthorized",F
+2023-09-01T00:00:00Z,46.42203,-124.33538,20230904Er,2023,Gray Whale,Pacific,WA,Alive,Unidentified,Unidentified,Un,N,N
+2023-10-01T00:00:00Z,26.4466,-113.3883,20231023Mn,2023,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,"Y, unauthorized",P
+2023-11-01T00:00:00Z,36.8166,-121.866,20231111Mn,2023,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2023-12-01T00:00:00Z,33.451,-117.683,20231217Mn,2023,Humpback Whale,Orange,CA,Alive,Unidentified,Unidentified,Un,Y,N
+2023-12-01T00:00:00Z,20.61,-105.27,20231220Mn,2023,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,"Y, unauthorized",P
+2024-02-01T00:00:00Z,46.08663,NaN,20240212Bp,2024,Fin Whale,Clatsop,OR,Dead,Fishery,"Dungeness crab commercial, OR",Dcc,Dead,Dead
+2024-02-01T00:00:00Z,39.402283,-123.85043,20240222Er,2024,Gray Whale,Mendocino,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,N
+2024-03-01T00:00:00Z,33.473434,-117.76495,20240322Er,2024,Gray Whale,Orange,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2024-04-01T00:00:00Z,44.74167,-124.46833,20240411Mn,2024,Humpback Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,N,"P, unauthorized fishermen response"
+2024-04-01T00:00:00Z,46.933,-124.0943,20240416Er,2024,Gray Whale,Grays Harbor,WA,"Alive, then dead",Fishery,"Dungeness crab commercial, WA and tribal",Dcc,Y,"P-SR, died later"
+2024-05-01T00:00:00Z,36.875,-122.005,20240517Mn_1,2024,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2024-05-01T00:00:00Z,36.875,-122.005,20240517Mn_2,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,N,N
+2024-06-01T00:00:00Z,46.66566,-124.79566,20240606Mn,2024,Humpback Whale,Grays Harbor,WA,Dead,Fishery,Groundfish trawl,Gt,N,"Y, unauthorized fishermen response"
+2024-07-01T00:00:00Z,46.251,-124.1396,20240706Mn_1,2024,Humpback Whale,Clatsop,OR,Alive,Unknown,Unidentified,Un,Y,N
+2024-07-01T00:00:00Z,33.71,-118.41,20240713Mn,2024,Humpback Whale,Los Angeles,CA,Alive,Unknown,Unidentified,Un,Y,F
+2024-07-01T00:00:00Z,46.283,-124.125,20240719Mn,2024,Humpback Whale,Pacific,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,N,"P, unauthorized fishermen response"
+2024-07-01T00:00:00Z,32.59211,-117.18574,20240726Mn,2024,Humpback Whale,Mexico,MX,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,N,"N, RABEN response"
+2024-08-01T00:00:00Z,37.8403,-122.67633,20240730Mn,2024,Humpback Whale,Marin,CA,Alive,Fishery,Coonstripe shrimp,Cs,N,"P, unauthorized fishermen response"
+2024-08-01T00:00:00Z,32.5512,-117.3362,20240806Mn,2024,Humpback Whale,San Diego,CA,Alive,Fishery,Gillnet,Gn,N,N
+2024-08-01T00:00:00Z,46.96,-124.6266,20240814Mn,2024,Humpback Whale,Grays Harbor,WA,Alive,Fishery,"Dungeness crab commercial, WA",Dcc,Y,P
+2024-08-01T00:00:00Z,43.411,-124.43066,20240819Mn,2024,Humpback Whale,Coos,OR,Alive,Fishery,"Dungeness crab commercial, OR/WA",Dcc,Y,"P, unauthorized fishermen response"
+2024-08-01T00:00:00Z,46.262,-124.26483,20240822Mn,2024,Humpback Whale,Pacific,WA,Alive,Unknown,Unidentified,Un,N,N
+2024-09-01T00:00:00Z,32.478,-117.3833,20240902Mn,2024,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,N
+2024-09-01T00:00:00Z,54.19477,-130.18452,20240903Mn,2024,Humpback Whale,Canada,BC,Alive,Fishery,"Dungeness crab commercial, WA and other gear",Dcc,Y,"F, DFO Canada response"
+2024-09-01T00:00:00Z,32.59211,-117.18574,20240905Mn,2024,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-09-01T00:00:00Z,36.656,-121.90173,20240921Mn,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-09-01T00:00:00Z,36.767,-121.8418,20240922Mn,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-09-01T00:00:00Z,37.843,-122.68426,20240924Mn,2024,Humpback Whale,Marin,CA,Alive,Fishery,Coonstripe shrimp,Cs,Y,N
+2024-09-01T00:00:00Z,41.541,-124.1379,20240925Er,2024,Gray Whale,Humboldt,CA,Alive,Unknown,Unidentified,Un,N,SR
+2024-09-01T00:00:00Z,36.8976,-122.11483,20240927Mn_1,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-09-01T00:00:00Z,36.665,-121.886665,20240927Mn_2,2024,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2024-09-01T00:00:00Z,36.675,-121.85667,20240928Mn,2024,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2024-10-01T00:00:00Z,37.52059,-122.51519,20241009Mn,2024,Humpback Whale,San Mateo,CA,Dead,Unknown,Unidentified,Un,N,N
+2024-10-01T00:00:00Z,36.78833,-121.8383,20241011Mn,2024,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2024-10-01T00:00:00Z,37.19383,-122.4572,20241019Mn,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,P
+2024-10-01T00:00:00Z,36.623,-122.07683,20241020Mn,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-10-01T00:00:00Z,36.6637,-121.9265,20241022Mn,2024,Humpback Whale,Monterey,CA,Alive,Unknown,Unidentified,Un,Y,N
+2024-10-01T00:00:00Z,34.03146,-119.18152,20241028Mn,2024,Humpback Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,N,N
+2024-11-01T00:00:00Z,34.3462,-119.6892,20241122Mn,2024,Humpback Whale,Santa Barbara,CA,Alive,Unknown,Unidentified,Un,N,N
+2024-12-01T00:00:00Z,33.550396,-118.02637,202412022Mn,2024,Humpback Whale,Orange,CA,Alive,Unknown,Unidentified,Un,N,N
+2024-12-01T00:00:00Z,21.0355,-105.2735,20241228Mn,2024,Humpback Whale,Mexico,CA,Alive,Fishery,"Dungeness crab commercial, state unknown",Dcc,N,N
+2025-01-01T00:00:00Z,45.22667,-124.035,20250106Mn,2025,Humpback Whale,Tillamook,OR,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,"Y, unathorized",P
+2025-01-01T00:00:00Z,48.572536,-123.02273,20250115Mn,2025,Humpback Whale,San Juan,WA,Alive,Fishery,Hook and Line,Hl,N,NA
+2025-04-01T00:00:00Z,33.734493,-118.43064,20240408Er,2025,Gray Whale,Los Angeles,CA,Alive,Fishery,Gillnet and rock crab,Gn/Rc,Y,P
+2025-04-01T00:00:00Z,36.804165,-121.84448,20250414Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,N,NA
+2025-04-01T00:00:00Z,47.1984,-124.3061,20250429Er,2025,Gray Whale,Grays Harbor,WA,Dead,Fishery,"Dungeness crab, tribal",Dcc,Dead,NA
+2025-05-01T00:00:00Z,35.51483,-121.4295,20250501Mn,2025,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,N,N
+2025-05-01T00:00:00Z,36.8033,-121.8133,20250505Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,Coonstripe shrimp,Cs,Y,SR
+2025-05-01T00:00:00Z,35.5148,-121.04295,20250506Mn,2025,Humpback Whale,San Luis Obispo,CA,Alive,Unknown,Unidentified,Un,Y,N
+2025-05-01T00:00:00Z,36.8038,-121.969,20250519Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,Monofilament,Mono,N,NA
+2025-05-01T00:00:00Z,33.512825,-117.9368,20250521Mn,2025,Humpback Whale,Orange,CA,Alive,Fishery,Monofilament,Mono,N,NA
+2025-06-01T00:00:00Z,36.6246,-121.8983,20250602Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,Gillnet,Gn,Y,N
+2025-06-01T00:00:00Z,40.72056,-124.39922,20250607Mn,2025,Humpback Whale,Humboldt,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2025-06-01T00:00:00Z,34.1046,-119.4482,20250619Mn,2025,Humpback Whale,Santa Barbara,CA,Alive,Fishery,Gillnet,Gn,Y,SR
+2025-06-01T00:00:00Z,41.325245,-124.082886,20250623Er,2025,Gray Whale,Humboldt,CA,Dead,Fishery,Gillnet,Gn,Dead,NA
+2025-06-01T00:00:00Z,36.6653,-121.8848,20250626Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,Rock crab,Rc,Y,N
+2025-07-01T00:00:00Z,37.6049,-122.69136,20250711Mn,2025,Humpback Whale,San Mateo,CA,Alive,Unknown,Unidentified,Un,N,N
+2025-07-01T00:00:00Z,48.6225,-122.761,20250714Mn,2025,Humpback Whale,San Juan,WA,Alive,Unknown,Unidentified,Un,Y,F
+2025-07-01T00:00:00Z,44.74563,-124.255196,20250720Mn,2025,Humpback Whale,Lincoln,OR,Alive,Unknown,Unidentified,Un,N,NA
+2025-07-01T00:00:00Z,36.600815,-122.022484,20250727Mn,2025,Humpback Whale,Monterey,CA,Alive,Fishery,Monofilament,Mono,N,NA
+2025-08-01T00:00:00Z,48.235,-123.99,20250810Mn,2025,Humpback Whale,Clallam,WA,Alive,Fishery,Gillnet,Gn,N,SR
+2025-08-01T00:00:00Z,48.4083,-122.82,20250820Mn,2025,Humpback Whale,San Juan,WA,Alive,Fishery,Canadian recreational prawn,Cr,Y,F
+2025-09-01T00:00:00Z,46.3928,-124.6062,20250910Mn,2025,Humpback Whale,Pacific,WA,Alive,Fishery,Sablefish pot,Sb,"Y, unathorized",P
+2025-09-01T00:00:00Z,48.2488,-125.791,20250915Mn,2025,Humpback Whale,Clallam,WA,Alive,Fishery,Netting,Nt,N,NA
+2025-09-01T00:00:00Z,35.435616,-121.05754,20250917Mn,2025,Humpback Whale,San Luis Obispo,CA,Alive,Fishery,"Dungeness crab commercial, CA",Dcc,Y,N
+2025-09-01T00:00:00Z,26.735315,-113.83452,20250925Mn,2025,Humpback Whale,MX,MX,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,"Y, unathorized",P
+2025-09-01T00:00:00Z,37.629772,-122.50327,20250926Mn,2025,Humpback Whale,San Mateo,CA,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,Y,N
+2025-09-01T00:00:00Z,33.8671,-119.4371,20250927Mn,2025,Humpback Whale,Ventura,CA,Alive,Unknown,Unidentified,Un,Y,N
+2025-10-01T00:00:00Z,33.436,-118.108,20251005Mn,2025,Humpback Whale,Orange,CA,Alive,Fishery,Rock crab,Rc,N,NA
+2025-10-01T00:00:00Z,32.7642,-117.3034,20251009Mn,2025,Humpback Whale,San Diego,CA,Alive,Unknown,Unidentified,Un,N,NA
+2025-10-01T00:00:00Z,37.8396,-122.6895,20251016Mn,2025,Humpback Whale,Marin,CA,Alive,Fishery,Coonstripe shrimp,Cs,Y,P
+2025-10-01T00:00:00Z,47.3285,-122.55483,20251020Mn,2025,Humpback Whale,Pierce,WA,Alive,Unknown,Unidentified,Un,Y,SR
+2025-11-01T00:00:00Z,44.34588,-124.09295,20251115Mn,2025,Humpback Whale,Lincoln,OR,Alive,Fishery,"Dungeness crab commercial, OR",Dcc,N,NA
+2025-11-01T00:00:00Z,48.685,-123.17515,20251117Mn,2025,Humpback Whale,San Juan,WA,Alive,Fishery,Canadian recreational crab,Cr,Y,P

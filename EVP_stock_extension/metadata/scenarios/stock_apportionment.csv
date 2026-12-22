@@ -1,0 +1,5 @@
+stock,probability,eligible_reports,total_reports,start_year,end_year,package_version,commit_sha,method_url,data_url
+HI,0.03470234,235,254,2014,2024,1.0.1,780a6b9292f24b9b3f042f457d919a266dcada78,https://github.com/kacurtis/ApportionMnStocks,https://upwell.pfeg.noaa.gov/erddap/tabledap/WCRWhaleEntanglements.csv
+MX-COW,0.56360293,235,254,2014,2024,1.0.1,780a6b9292f24b9b3f042f457d919a266dcada78,https://github.com/kacurtis/ApportionMnStocks,https://upwell.pfeg.noaa.gov/erddap/tabledap/WCRWhaleEntanglements.csv
+CASM,0.38247966,235,254,2014,2024,1.0.1,780a6b9292f24b9b3f042f457d919a266dcada78,https://github.com/kacurtis/ApportionMnStocks,https://upwell.pfeg.noaa.gov/erddap/tabledap/WCRWhaleEntanglements.csv
+MX-NP,0.01921507,235,254,2014,2024,1.0.1,780a6b9292f24b9b3f042f457d919a266dcada78,https://github.com/kacurtis/ApportionMnStocks,https://upwell.pfeg.noaa.gov/erddap/tabledap/WCRWhaleEntanglements.csv

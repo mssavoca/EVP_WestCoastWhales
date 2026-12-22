@@ -1,0 +1,10 @@
+environment_state,mortality_state,original_coupled_scenario
+good,good,True
+good,typical,False
+good,bad,False
+typical,good,False
+typical,typical,True
+typical,bad,False
+bad,good,False
+bad,typical,False
+bad,bad,True

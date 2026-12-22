@@ -1,0 +1,2 @@
+"seed","replicates","horizons","quasi_extinction_fraction"
+42,1000,"10;25;50;75;100",0.1

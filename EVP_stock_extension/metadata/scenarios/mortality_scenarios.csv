@@ -1,0 +1,7 @@
+mortality_state,source,min,max,normal_location,normal_sd,distribution,units,provenance
+good,entanglement,3,10,6.5,1.7857142857142858,truncated_normal_rounded,regional annual deaths,User-defined ranges; midpoint and SD provisional
+good,vessel_strike,5,20,10.0,3.826530612244898,truncated_normal_rounded,regional annual deaths,Savoca baseline; geographic allocation pending
+typical,entanglement,20,45,32.5,6.377551020408164,truncated_normal_rounded,regional annual deaths,User-defined ranges; midpoint and SD provisional
+typical,vessel_strike,15,30,22.0,3.826530612244898,truncated_normal_rounded,regional annual deaths,Savoca baseline; geographic allocation pending
+bad,entanglement,70,100,85.0,7.653061224489796,truncated_normal_rounded,regional annual deaths,User-defined ranges; midpoint and SD provisional
+bad,vessel_strike,30,60,44.0,7.653061224489796,truncated_normal_rounded,regional annual deaths,Savoca baseline; geographic allocation pending

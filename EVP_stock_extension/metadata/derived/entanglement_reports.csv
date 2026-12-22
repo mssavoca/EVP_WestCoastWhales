@@ -1,0 +1,255 @@
+"time","latitude","longitude","CaseID","Year","Common_Name","Report_County","State","Alive_Dead","Entanglement_Type","Entanglement_Fishery","Entanglement_Fishery_Code","Entanglement_Response","Entanglement_Removed","spatial_status","usable"
+"2014-04-01T00:00:00Z",36.798,-121.931,"20140427Mn",2014,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","eligible",TRUE
+"2014-05-01T00:00:00Z",36.798,-121.931,"20140501Mn",2014,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2014-05-01T00:00:00Z",46.943,-124.283,"20140506Mn_2",2014,"Humpback Whale","Grays Harbor","WA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","F","eligible",TRUE
+"2014-06-01T00:00:00Z",32.8526,-118.536,"20140605Mn_1",2014,"Humpback Whale","Los Angeles","CA","Dead","Fishery","Dungeness crab commercial, CA","Dcc","Dead","Dead","eligible",TRUE
+"2014-06-01T00:00:00Z",34.105,-119.61,"20140605Mn_2",2014,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","F","eligible",TRUE
+"2014-07-01T00:00:00Z",33.209,-117.461,"20140719Mn",2014,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","Y,unauthorized","N","eligible",TRUE
+"2014-08-01T00:00:00Z",36.7166,-122.35,"20140828Mn",2014,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, state unknown","Dcc","Y","SR","eligible",TRUE
+"2014-09-01T00:00:00Z",36.795,-121.842,"20140912Mn",2014,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2014-09-01T00:00:00Z",36.795,-121.842,"20140913Mn",2014,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","P","eligible",TRUE
+"2014-09-01T00:00:00Z",44.504,-124.545,"20140919Mn",2014,"Humpback Whale","Lincoln","OR","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2014-09-01T00:00:00Z",36.791,-121.831,"20140920Mn_1",2014,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","F","eligible",TRUE
+"2014-09-01T00:00:00Z",47.836,-125.021,"20140920Mn_2",2014,"Humpback Whale","Clallam","WA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2014-09-01T00:00:00Z",36.791,-122.021,"20140921Mn",2014,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","N","eligible",TRUE
+"2014-10-01T00:00:00Z",45.865,-124.705,"20141011Mn",2014,"Humpback Whale","Lincoln","OR","Dead","Fishery","Sablefish pot commercial, OR","Sb","Dead","Dead","eligible",TRUE
+"2014-10-01T00:00:00Z",36.717,-122.35,"20141024Mn",2014,"Humpback Whale","Monterey","CA","Alive","Other","Other","Ot","Y","F","eligible",TRUE
+"2014-11-01T00:00:00Z",36.7166,-122.35,"20141111Mn",2014,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-01-01T00:00:00Z",36.744,-121.874,"20150108Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2015-01-01T00:00:00Z",36.755,-121.87,"20150119Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2015-02-01T00:00:00Z",36.809,-121.864,"20150216Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2015-02-01T00:00:00Z",36.803,-121.833,"20150217Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab recreational, CA","Dcr","Y","N","eligible",TRUE
+"2015-03-01T00:00:00Z",23.05336,-109.51882,"20150323Mn",2015,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"outside_continuous_domain",FALSE
+"2015-03-01T00:00:00Z",36.935,-121.972,"20150326Mn",2015,"Humpback Whale","Santa Cruz","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-05-01T00:00:00Z",36.809,-121.813,"20150514Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N","SR","eligible",TRUE
+"2015-05-01T00:00:00Z",34.225,-119.824,"20150516Mn",2015,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2015-05-01T00:00:00Z",33.439,-117.696,"20150528Mn",2015,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-06-01T00:00:00Z",36.645,-121.913,"20150609Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","SR","eligible",TRUE
+"2015-06-01T00:00:00Z",36.943,-122.013,"20150621Mn",2015,"Humpback Whale","Santa Cruz","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-06-01T00:00:00Z",36.977,-122.192,"20150625Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N","SR","eligible",TRUE
+"2015-06-01T00:00:00Z",42.7052,-125.417,"20150627Mn",2015,"Humpback Whale","Canada","BC","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","P","eligible",TRUE
+"2015-07-01T00:00:00Z",36.796,-121.816,"20150703Mn",2015,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","P","eligible",TRUE
+"2015-07-01T00:00:00Z",47.962,-124.835,"20150707Mn",2015,"Humpback Whale","Clallam","WA","Alive","Fishery","Net","Nt","Y",NA,"eligible",TRUE
+"2015-07-01T00:00:00Z",39.556,-124.09,"20150712Mn",2015,"Humpback Whale","Mendocino","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-07-01T00:00:00Z",39.43,-123.831,"20150713Mn",2015,"Humpback Whale","Mendocino","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-07-01T00:00:00Z",36.796,-121.835,"20150719Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2015-08-01T00:00:00Z",36.798,-121.813,"20150810Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2015-08-01T00:00:00Z",34.001,-119.448,"20150826Mn",2015,"Humpback Whale","Ventura","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-09-01T00:00:00Z",33.583,-118.6,"20150910Mn",2015,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","Y,unauthorized","N","eligible",TRUE
+"2015-09-01T00:00:00Z",36.796,-121.866,"20150914Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-09-01T00:00:00Z",33.394,-118.319,"20150925Mn",2015,"Humpback Whale","Los Angeles","CA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","N","F","eligible",TRUE
+"2015-09-01T00:00:00Z",33.366,-117.671,"20150926Mn",2015,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-09-01T00:00:00Z",34.043,-119.019,"20150927Mn",2015,"Humpback Whale","Ventura","CA","Alive","Fishery","Net","Nt","N",NA,"eligible",TRUE
+"2015-09-01T00:00:00Z",33.541,-118.139,"20150929Mn",2015,"Humpback Whale","Orange","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"eligible",TRUE
+"2015-10-01T00:00:00Z",33.706,-118.249,"20151017Mn",2015,"Humpback Whale","Los Angeles","CA","Alive","Fishery","Gillnet","Gn","Y","N","eligible",TRUE
+"2015-10-01T00:00:00Z",36.795,-121.853,"20151023Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2015-10-01T00:00:00Z",32.912,-117.358,"20151025Mn",2015,"Humpback Whale","San Diego","CA","Alive","Fishery","Spiny lobster commercial, CA","Lb","Y","F","eligible",TRUE
+"2015-11-01T00:00:00Z",32.776,-117.259,"20151107Mn",2015,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2015-11-01T00:00:00Z",36.703,-121.991,"20151108Mn",2015,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-01-01T00:00:00Z",37.583,-123.70003,"20160127Mn",2016,"Humpback Whale","Marin","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-02-01T00:00:00Z",33.7085,-118.3808,"20160204Mn",2016,"Humpback Whale","Los Angeles","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-02-01T00:00:00Z",32.8695,-117.7515,"20160221Mn",2016,"Humpback Whale","San Diego","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","F","eligible",TRUE
+"2016-03-01T00:00:00Z",33.4216,-117.7256,"20160304Mn",2016,"Humpback Whale","Orange","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","F-SR","eligible",TRUE
+"2016-04-01T00:00:00Z",36.8171,-121.833,"20160411Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-04-01T00:00:00Z",36.815,-121.86,"20160416Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-04-01T00:00:00Z",36.8116,-121.9567,"20160418Mn",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2016-04-01T00:00:00Z",36.803,-121.874,"20160420Mn_1",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2016-04-01T00:00:00Z",41.36,-124.4975,"20160420Mn_2",2016,"Humpback Whale","Humboldt","CA","Alive","Fishery","Sablefish pot commercial, state unknown","Sb","Y,unauthorized","P","eligible",TRUE
+"2016-04-01T00:00:00Z",36.75,-121.95,"20160420Mn_3",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","eligible",TRUE
+"2016-05-01T00:00:00Z",36.638,-121.986,"20160508Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F-SR","eligible",TRUE
+"2016-05-01T00:00:00Z",36.724,-121.9598,"20160510Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","eligible",TRUE
+"2016-05-01T00:00:00Z",36.8183,-121.956,"20160512Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","eligible",TRUE
+"2016-05-01T00:00:00Z",44.3133,-124.9316,"20160517Mn_2",2016,"Humpback Whale","Lincoln","OR","Alive","Fishery","Sablefish pot commercial, OR","Sb","Y,unauthorized","P","eligible",TRUE
+"2016-05-01T00:00:00Z",36.86,-121.9625,"20160522Mn_1",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-05-01T00:00:00Z",36.872,-121.975,"20160522Mn_2",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-05-01T00:00:00Z",37.425,-122.558,"20160527Mn",2016,"Humpback Whale","San Mateo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-06-01T00:00:00Z",34.1384,-119.9292,"20160601Mn_1",2016,"Humpback Whale","Santa Barbara","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-06-01T00:00:00Z",38.2718,-123.0973,"20160601Mn_2",2016,"Humpback Whale","Sonoma","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"eligible",TRUE
+"2016-06-01T00:00:00Z",36.754,-121.918,"20160602Mn",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-06-01T00:00:00Z",36.833,-121.99,"20160604Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-06-01T00:00:00Z",36.747,-121.952,"20160609Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Gillnet","Gn","Y","N","eligible",TRUE
+"2016-06-01T00:00:00Z",48.8627,-125.3458,"20160612Mn_2",2016,"Humpback Whale","Canada","BC","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","outside_continuous_domain",FALSE
+"2016-06-01T00:00:00Z",36.68,-121.925,"20160617Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-06-01T00:00:00Z",37.68,-122.56,"20160624Mn",2016,"Humpback Whale","San Mateo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-07-01T00:00:00Z",36.763,-122.022,"20160705Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-08-01T00:00:00Z",35.1103,-120.653,"20160801Mn",2016,"Humpback Whale","San Luis Obispo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",33.6025,-117.952,"20160806Mn",2016,"Humpback Whale","Orange","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-08-01T00:00:00Z",36.805,-121.946,"20160809Mn",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",36.8737,-122.125,"20160812Mn",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",36.6617,-121.8875,"20160816Mn_1",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",37.77,-122.869,"20160816Mn_2",2016,"Humpback Whale","San Francisco","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",35.3597,-120.9251,"20160824Mn_1",2016,"Humpback Whale","San Luis Obispo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",36.73,-121.926,"20160824Mn_2",2016,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2016-08-01T00:00:00Z",37.7542,-122.9135,"20160827Mn",2016,"Humpback Whale","San Francisco","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",36.741,-122,"20160828Mn_1",2016,"Humpback Whale","San Luis Obispo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-08-01T00:00:00Z",36.6693,-121.933,"20160828Mn_2",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2016-09-01T00:00:00Z",37.5115,-122.805,"20160917Mn",2016,"Humpback Whale","San Mateo","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","N",NA,"eligible",TRUE
+"2016-09-01T00:00:00Z",37.97,-123.092,"20160925Mn",2016,"Humpback Whale","Marin","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-09-01T00:00:00Z",37.951,-123.31,"20160926Mn",2016,"Humpback Whale","Marin","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2016-10-01T00:00:00Z",37.6423,-122.82135,"20161009Mn",2016,"Humpback Whale","San Francisco","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-10-01T00:00:00Z",33.57,-117.998,"20161012Mn",2016,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2016-10-01T00:00:00Z",33.48998,-118.213356,"20161021Mn_2",2016,"Humpback Whale","Orange","CA","Alive","Fishery","Gillnet","Gn","N",NA,"eligible",TRUE
+"2016-10-01T00:00:00Z",36.645,-121.8942,"20161026Mn",2016,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N","F-SR","eligible",TRUE
+"2016-11-01T00:00:00Z",22.85177,-109.9063,"20161126Mn",2016,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","outside_continuous_domain",FALSE
+"2016-12-01T00:00:00Z",38.3535,-123.1105,"20161203Mn",2016,"Humpback Whale","Sonoma","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2016-12-01T00:00:00Z",38.296,-123.0517,"20161208Mn",2016,"Humpback Whale","Sonoma","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y, unauthorized","F","eligible",TRUE
+"2016-12-01T00:00:00Z",22.7086,-109.8712,"20161213Mn",2016,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y,unauthorized","N","outside_continuous_domain",FALSE
+"2017-01-01T00:00:00Z",21.522,-105.2859,"20170106Mn",2017,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab recreational, CA","Dcr","Y","F","outside_continuous_domain",FALSE
+"2017-04-01T00:00:00Z",36.72,-122.022,"20170417Mn",2017,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","eligible",TRUE
+"2017-06-01T00:00:00Z",36.754,-121.823,"20170617Mn",2017,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-06-01T00:00:00Z",36.8262,-122.0024,"20170618Mn",2017,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2017-06-01T00:00:00Z",36.8016,-121.8156,"20170623Mn",2017,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2017-07-01T00:00:00Z",47.05611,-124.18916,"20170702Mn",2017,"Humpback Whale","Grays Harbor","WA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","N","eligible",TRUE
+"2017-07-01T00:00:00Z",41.6073,-124.4142,"20170713Mn",2017,"Humpback Whale","Humboldt","CA","Alive","Fishery","Sablefish pot commercial, CA and Coonstripe shrimp commercial, CA","Sb","Y","F","eligible",TRUE
+"2017-07-01T00:00:00Z",32.6582,-117.4164,"20170723Mn",2017,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-08-01T00:00:00Z",36.75,-122.966,"20170823Mn_1",2017,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-08-01T00:00:00Z",43.1833,-125.1333,"20170823Mn_2",2017,"Humpback Whale","Coos","OR","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-09-01T00:00:00Z",32.8217,-117.3303,"20170903Mn",2017,"Humpback Whale","San Diego","CA","Alive","Fishery","Dungeness crab commercial, tribal WA","Dcc","Y,unauthorized","P","eligible",TRUE
+"2017-09-01T00:00:00Z",33.56,-118.057,"20170920Mn",2017,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-10-01T00:00:00Z",36.79,-121.87167,"20171002Mn",2017,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2017-10-01T00:00:00Z",48.64307,-123.221,"20171006Mn",2017,"Humpback Whale","San Juan","WA","Alive","Fishery","Net","Nt","N",NA,"outside_continuous_domain",FALSE
+"2017-11-01T00:00:00Z",36.72991,-121.8577,"20171125Mn",2017,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","F-SR","eligible",TRUE
+"2017-12-01T00:00:00Z",36.5915,-121.9659,"20171206Mn",2017,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2017-12-01T00:00:00Z",20.722,-105.427,"20171229Mn",2017,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","N","outside_continuous_domain",FALSE
+"2018-04-01T00:00:00Z",47.0387,-124.264,"20180429Mn",2018,"Humpback Whale","Grays Harbor","WA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y, unauthorized","P","eligible",TRUE
+"2018-05-01T00:00:00Z",36.7733,-122.6469,"20180513Mn",2018,"Humpback Whale","San Francisco","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-05-01T00:00:00Z",35.3208,-120.9192,"20180514Mn",2018,"Humpback Whale","Morro Bay","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-05-01T00:00:00Z",36.1686,-121.7003,"20180516Mn",2018,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-05-01T00:00:00Z",47.0063,-124.1773,"20180517Mn",2018,"Humpback Whale","Grays Harbor","WA","Dead","Fishery","Dungeness crab commercial, WA and tribal","Dcc","Dead","Dead","eligible",TRUE
+"2018-05-01T00:00:00Z",36.83655,-122.1198,"20180523Mn",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2018-05-01T00:00:00Z",36.6427,-121.9389,"20180527Mn",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, state unknown","Dcc","Y","N","eligible",TRUE
+"2018-06-01T00:00:00Z",37.6177,-122.498,"20180629Mn",2018,"Humpback Whale","San Mateo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-07-01T00:00:00Z",33.8507,-118.4189,"20180702Mn",2018,"Humpback Whale","Los Angeles","CA","Dead","Fishery","Gillnet","Gn","Dead","Dead","eligible",TRUE
+"2018-07-01T00:00:00Z",47.338,-124.3632,"20180707Mn",2018,"Humpback Whale","Grays Harbor","WA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-07-01T00:00:00Z",36.645,-121.983,"20180712Mn",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2018-07-01T00:00:00Z",39.4902,-123.805,"20180715Mn",2018,"Humpback Whale","Mendocino","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-07-01T00:00:00Z",23.22779,-106.45146,"20180718Mn",2018,"Humpback Whale","Mexico","MX","Dead","Fishery","Dungeness crab commercial, CA","Dcc","Dead","Dead","outside_continuous_domain",FALSE
+"2018-07-01T00:00:00Z",48.323,-124.1379,"20180728Mn",2018,"Humpback Whale","Clallam","WA","Alive","Fishery","Gillnet tribal, WA","Gn","Y, unauthorized","P","eligible",TRUE
+"2018-07-01T00:00:00Z",43.6521,-124.5073,"20180730Mn",2018,"Humpback Whale","Douglas","OR","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2018-08-01T00:00:00Z",48.3133,-123.567,"20180803Mn",2018,"Humpback Whale","Clallam","WA","Alive","Fishery","Net","Nt","N",NA,"eligible",TRUE
+"2018-08-01T00:00:00Z",40.79967,-124.3745,"20180805Mn",2018,"Humpback Whale","Humboldt","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2018-08-01T00:00:00Z",46.81275,-124.1439,"20180806Mn",2018,"Humpback Whale","Grays Harbor","WA","Dead","Unknown","Unidentified","Un","Dead","Dead","eligible",TRUE
+"2018-08-01T00:00:00Z",33.10162,-117.3498,"20180811Mn_1",2018,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2018-08-01T00:00:00Z",48.3462,-124.2583,"20180811Mn_2",2018,"Humpback Whale","Clallam","WA","Alive","Fishery","Gillnet tribal, WA","Gn","N","F, Died next day","eligible",TRUE
+"2018-08-01T00:00:00Z",48.4407,-124.7422,"20180812Mn",2018,"Humpback Whale","Clallam","WA","Alive","Fishery","Gillnet tribal, WA","Gn","Y","N","eligible",TRUE
+"2018-08-01T00:00:00Z",37.64337,-123.0196,"20180826Mn",2018,"Humpback Whale","San Francisco","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-09-01T00:00:00Z",36.6715,-121.8475,"20180904Mn",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn recreational, CA","Spr","Y","F-SR","eligible",TRUE
+"2018-09-01T00:00:00Z",46.0667,-124.6667,"20180917Mn",2018,"Humpback Whale","Clatsop","OR","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-09-01T00:00:00Z",32.5889,-117.8531,"20180921Mn",2018,"Humpback Whale","San Diego","CA","Dead","Fishery","Dungeness crab commercial, CA","Dcc","Dead","Dead","eligible",TRUE
+"2018-09-01T00:00:00Z",35.37,-120.96,"20180927Mn",2018,"Humpback Whale","San Luis Obispo","CA","Alive","Unknown","Unidentified","Un","Y, unauthorized","P","eligible",TRUE
+"2018-09-01T00:00:00Z",36.785,-122.0417,"20180929Mn",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2018-09-01T00:00:00Z",35.3326,-121.3303,"20180930Mn_2",2018,"Humpback Whale","San Luis Obispo","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-10-01T00:00:00Z",36.5716,-122.0339,"20181012Mn_1",2018,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y, unauthorized","P","eligible",TRUE
+"2018-10-01T00:00:00Z",37.4179,-122.4978,"20181012Mn_2",2018,"Humpback Whale","San Mateo","CA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","N","P","eligible",TRUE
+"2018-10-01T00:00:00Z",40.01373,-124.0607,"20181015Mn",2018,"Humpback Whale","Mendocino","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2018-11-01T00:00:00Z",36.68,-121.8767,"20181104Mn",2018,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2018-11-01T00:00:00Z",32.77333,-117.2717,"20181117Mn",2018,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2018-12-01T00:00:00Z",37.94278,-122.8036,"20181203Mn",2018,"Humpback Whale","Marin","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2019-03-01T00:00:00Z",34.114,-119.3024,"20190324Mn",2019,"Humpback Whale","Ventura","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-04-01T00:00:00Z",25.9286,-111.352,"20190414Mn",2019,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","F","outside_continuous_domain",FALSE
+"2019-05-01T00:00:00Z",34.3928,-120.1217,"20190505Mn",2019,"Humpback Whale","Santa Barbara","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-06-01T00:00:00Z",48.4735,-124.9043,"20190629Mn",2019,"Humpback Whale","Clallam","WA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-07-01T00:00:00Z",37.9547,-123.4684,"20190709Mn",2019,"Humpback Whale","Marin","CA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","P","eligible",TRUE
+"2019-08-01T00:00:00Z",36.674,-121.868,"20190801Mn",2019,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2019-08-01T00:00:00Z",36.6846,-121.8497,"20190806Mn",2019,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-08-01T00:00:00Z",33.85612,-119.9262,"20190807Mn",2019,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"eligible",TRUE
+"2019-08-01T00:00:00Z",48.39,-124.793,"20190808Mn",2019,"Humpback Whale","Clallam","WA","Alive","Unknown","Unidentified","Un","Y","P","eligible",TRUE
+"2019-08-01T00:00:00Z",36.641,-121.91,"20190812Mn",2019,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-08-01T00:00:00Z",36.681,-121.8656,"20190815Mn",2019,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y,unauthorized","P","eligible",TRUE
+"2019-10-01T00:00:00Z",32.75,-118.416,"20191002Mn",2019,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","N",NA,"eligible",TRUE
+"2019-10-01T00:00:00Z",40.808,-124.2,"20191023Mn",2019,"Humpback Whale","Humboldt","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F, euthanized","eligible",TRUE
+"2019-11-01T00:00:00Z",32.85293,-117.2834,"20191121Mn",2019,"Humpback Whale","San Diego","CA","Alive","Fishery","Dungeness crab, unknown, and rock crab commercial, CA","DccRc","Y","P","eligible",TRUE
+"2019-12-01T00:00:00Z",36.9073,-121.9962,"20191204Mn",2019,"Humpback Whale","Santa Cruz","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2019-12-01T00:00:00Z",36.883,-122.0433,"20191209Mn",2019,"Humpback Whale","Santa Cruz","CA","Alive","Fishery","Dungeness crab recreational, CA","Dcr","Y","F","eligible",TRUE
+"2020-02-01T00:00:00Z",32.454,-117.283,"20200214Mn",2020,"Humpback Whale","San Diego","CA","Alive","Fishery","Gillnet","Gn","Y","N","eligible",TRUE
+"2020-02-01T00:00:00Z",36.651585,-122.024086,"20200228Mn",2020,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2020-04-01T00:00:00Z",33.960033,-119.54453,"20200413Mn",2020,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","P","eligible",TRUE
+"2020-04-01T00:00:00Z",33.246517,-118.097565,"20200415Mn",2020,"Humpback Whale","Orange","CA","Alive","Fishery","Gillnet","Gn","N","N","eligible",TRUE
+"2020-05-01T00:00:00Z",36.808,-121.7984,"20200516Mn",2020,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","eligible",TRUE
+"2020-06-01T00:00:00Z",38.0022,-123.0114,"20200613Mn",2020,"Humpback Whale","Marin","CA","Dead","Fishery","Dungeness crab commercial, OR","Dcc","Dead","N","eligible",TRUE
+"2020-07-01T00:00:00Z",36.873333,-122.081665,"20200703Mn",2020,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2020-07-01T00:00:00Z",45.262,-124.302,"20200730Mn",2020,"Humpback Whale","Lincoln","OR","Dead","Unknown","Unidentified","Un","Dead","N","eligible",TRUE
+"2020-08-01T00:00:00Z",48.343334,-124.38,"20200831Mn",2020,"Humpback Whale","Clallam","WA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2020-10-01T00:00:00Z",36.7204,-122.061714,"20201013Mn",2020,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","SR","eligible",TRUE
+"2021-01-01T00:00:00Z",32.285,-118.4633,"20210128Mn",2021,"Humpback Whale","San Diego","CA","Alive","Fishery","Drift Gillnet, state unknown","DGN","Y, unauthorized","P","eligible",TRUE
+"2021-04-01T00:00:00Z",34.15967,-119.3555,"20210403Mn",2021,"Humpback Whale","Ventura","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2021-05-01T00:00:00Z",34.4951,-120.7034,"20210513Mn",2021,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","U","eligible",TRUE
+"2021-06-01T00:00:00Z",34.111,-119.923,"20210603Mn",2021,"Humpback Whale","Santa Barbara","CA","Alive","Fishery","Experimental Commercial Box crab, CA","Ebc","Y","N","eligible",TRUE
+"2021-06-01T00:00:00Z",22.6319,-109.9088,"20210609Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y- mexico","N","outside_continuous_domain",FALSE
+"2021-06-01T00:00:00Z",34.0095,-119.4028,"20210620Mn",2021,"Humpback Whale","Ventura","CA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","N","eligible",TRUE
+"2021-06-01T00:00:00Z",47.1738,-124.6378,"20210624Mn",2021,"Humpback Whale","Grays Harbor","WA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2021-06-01T00:00:00Z",43.312,-124.59,"20210630Mn",2021,"Humpback Whale","Coos","OR","Alive","Unidentified","Dungeness crab commercial, state unknown","Dcc","Y","P","eligible",TRUE
+"2021-07-01T00:00:00Z",32.6636,-117.245,"20210713Mn",2021,"Humpback Whale","San Diego","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2021-08-01T00:00:00Z",34.2361,-119.8397,"20210828Mn",2021,"Humpback Whale","Santa Barbara","CA","Alive","Unidentified","Unidentified","Un","N","N","eligible",TRUE
+"2021-09-01T00:00:00Z",35.41178,-120.89785,"20210906Mn",2021,"Humpback Whale","San Luis Obispo","CA","Alive","Unidentified","Recreational hook and line","Hl","N","N","eligible",TRUE
+"2021-10-01T00:00:00Z",32.4573,-119.702,"20211017Mn",2021,"Humpback Whale","San Diego","CA","Alive","Fishery","Spiny lobster commercial, CA","Lb","Y-unauthorized","P","eligible",TRUE
+"2021-11-01T00:00:00Z",33.25,-117.983,"20211103Mn",2021,"Humpback Whale","Los Angeles","CA","Alive","Fishery","Gillnet","Gn","N","N","eligible",TRUE
+"2021-11-01T00:00:00Z",24.5413,-112.214,"20211129Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","P","outside_continuous_domain",FALSE
+"2021-12-01T00:00:00Z",48.74216,-123.05583,"20211203Mn",2021,"Humpback Whale","San Juan","WA","Alive","Unidentified","Unidentified","Un","Y","N","outside_continuous_domain",FALSE
+"2021-12-01T00:00:00Z",21.02764,-105.9036,"20211207Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, WA","Dcc","N","N","outside_continuous_domain",FALSE
+"2021-12-01T00:00:00Z",32.7283,-119.0167,"20211212Mn",2021,"Humpback Whale","Jefferson","CA","Alive","Fishery","Drift Gillnet, state unknown","DGN","Y-fishermen","F","eligible",TRUE
+"2022-01-01T00:00:00Z",36.58116,-122.0858,"20220127Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","N","N","eligible",TRUE
+"2022-02-01T00:00:00Z",22.751,-109.7978,"20220213Mn",2022,"Humpback Whale","MX","Mexico","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2022-03-01T00:00:00Z",37.527,-122.606,"20220311Mn",2022,"Humpback Whale","San Mateo","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","eligible",TRUE
+"2022-03-01T00:00:00Z",36.8316,-121.885,"20220319Mn",2022,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P-SR","eligible",TRUE
+"2022-03-01T00:00:00Z",36.9173,-122.01967,"20220321Mn",2022,"Humpback Whale","Santa Cruz","CA","Alive","Unidentified","Unidentified","Un","N","N","eligible",TRUE
+"2022-03-01T00:00:00Z",36.791668,-121.88,"20220328Mn",2022,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2022-05-01T00:00:00Z",36.6466,-121.9666,"20220520Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2022-05-01T00:00:00Z",36.783,-121.8183,"20220526Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","SR","eligible",TRUE
+"2022-07-01T00:00:00Z",41.0883,-124.24825,"20220703Mn",2022,"Humpback Whale","Humboldt","CA","Alive","Fishery","Gillnet","Gn","Y","N","eligible",TRUE
+"2022-07-01T00:00:00Z",36.6733,-122.96833,"20220724Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","SR","eligible",TRUE
+"2022-08-01T00:00:00Z",36.2166,-121.905,"20220830Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2022-09-01T00:00:00Z",36.7346,-121.977,"20220909Mn",2022,"Humpback Whale","Monterey","CA","Alive","Fishery","Gillnet","Gn","Y","N","eligible",TRUE
+"2022-09-01T00:00:00Z",36.61055,-122.06063,"20220910Mn",2022,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","N","eligible",TRUE
+"2022-10-01T00:00:00Z",33.10359,-117.3305,"20220925Mn",2022,"Humpback Whale","San Diego","CA","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","F","eligible",TRUE
+"2022-10-01T00:00:00Z",33.4481,-117.6786,"20221008Mn",2022,"Humpback Whale","Orange","CA","Alive","Unidentified","Unidentified","Un","Y","P","eligible",TRUE
+"2022-10-01T00:00:00Z",36.7955,-121.98067,"20221010Mn",2022,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2022-11-01T00:00:00Z",36.9333,-122.1183,"20221125Mn",2022,"Humpback Whale","Santa Cruz","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2022-12-01T00:00:00Z",20.6314,-105.44567,"20221205Mn",2022,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","F","outside_continuous_domain",FALSE
+"2023-04-01T00:00:00Z",36.7851,-121.8375,"20230417Mn",2023,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","P-SR","eligible",TRUE
+"2023-04-01T00:00:00Z",36.8653,-122.05835,"20230420Mn",2023,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2023-04-01T00:00:00Z",36.8058,-121.807,"20230424Mn",2023,"Humpback Whale","Monterey","CA","Alive","Fishery","Spot prawn commercial, CA","Sp","Y","P","eligible",TRUE
+"2023-05-01T00:00:00Z",36.84807,-121.8825,"20230512Mn",2023,"Humpback Whale","Monterey","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2023-06-01T00:00:00Z",33.985516,-119.58528,"20230602Mn",2023,"Humpback Whale","Santa Barbara","CA","Alive","Unidentified","Unidentified","Un","N","N","eligible",TRUE
+"2023-06-01T00:00:00Z",36.80733,-121.83233,"20230611Mn",2023,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","eligible",TRUE
+"2023-06-01T00:00:00Z",32.4807,-117.3624,"20230629Mn",2023,"Humpback Whale","San Diego","CA","Alive","Fishery","Gillnet","Gn","N","N","eligible",TRUE
+"2023-07-01T00:00:00Z",44.81,-124.0747,"20230712Mn",2023,"Humpback Whale","Lincoln","OR","Alive","Fishery","Dungeness crab commercial, WA","Dcc","N","N","eligible",TRUE
+"2023-07-01T00:00:00Z",46.28433,-124.6464,"20230717Mn",2023,"Humpback Whale","Pacific","WA","Alive","Fishery","Halibut longline + Sablefish pot","Sb/Hll","Y","N","eligible",TRUE
+"2023-07-01T00:00:00Z",36.79833,-121.9117,"20230719Mn",2023,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2023-08-01T00:00:00Z",36.7043,-121.9859,"20230819Mn",2023,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2023-08-01T00:00:00Z",43.80833,-124.602,"20230822Mn",2023,"Humpback Whale","Coos","OR","Alive","Fishery","Groundfish trawl","Gt","Y, unauthorized","F","eligible",TRUE
+"2023-10-01T00:00:00Z",26.4466,-113.3883,"20231023Mn",2023,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2023-11-01T00:00:00Z",36.8166,-121.866,"20231111Mn",2023,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2023-12-01T00:00:00Z",33.451,-117.683,"20231217Mn",2023,"Humpback Whale","Orange","CA","Alive","Unidentified","Unidentified","Un","Y","N","eligible",TRUE
+"2023-12-01T00:00:00Z",20.61,-105.27,"20231220Mn",2023,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2024-04-01T00:00:00Z",44.74167,-124.46833,"20240411Mn",2024,"Humpback Whale","Lincoln","OR","Alive","Fishery","Dungeness crab commercial, OR","Dcc","N","P, unauthorized fishermen response","eligible",TRUE
+"2024-05-01T00:00:00Z",36.875,-122.005,"20240517Mn_1",2024,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2024-05-01T00:00:00Z",36.875,-122.005,"20240517Mn_2",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-06-01T00:00:00Z",46.66566,-124.79566,"20240606Mn",2024,"Humpback Whale","Grays Harbor","WA","Dead","Fishery","Groundfish trawl","Gt","N","Y, unauthorized fishermen response","eligible",TRUE
+"2024-07-01T00:00:00Z",46.251,-124.1396,"20240706Mn_1",2024,"Humpback Whale","Clatsop","OR","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-07-01T00:00:00Z",33.71,-118.41,"20240713Mn",2024,"Humpback Whale","Los Angeles","CA","Alive","Unknown","Unidentified","Un","Y","F","eligible",TRUE
+"2024-07-01T00:00:00Z",46.283,-124.125,"20240719Mn",2024,"Humpback Whale","Pacific","WA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","N","P, unauthorized fishermen response","eligible",TRUE
+"2024-07-01T00:00:00Z",32.59211,-117.18574,"20240726Mn",2024,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, OR","Dcc","N","N, RABEN response","eligible",TRUE
+"2024-08-01T00:00:00Z",37.8403,-122.67633,"20240730Mn",2024,"Humpback Whale","Marin","CA","Alive","Fishery","Coonstripe shrimp","Cs","N","P, unauthorized fishermen response","eligible",TRUE
+"2024-08-01T00:00:00Z",32.5512,-117.3362,"20240806Mn",2024,"Humpback Whale","San Diego","CA","Alive","Fishery","Gillnet","Gn","N","N","eligible",TRUE
+"2024-08-01T00:00:00Z",46.96,-124.6266,"20240814Mn",2024,"Humpback Whale","Grays Harbor","WA","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","P","eligible",TRUE
+"2024-08-01T00:00:00Z",43.411,-124.43066,"20240819Mn",2024,"Humpback Whale","Coos","OR","Alive","Fishery","Dungeness crab commercial, OR/WA","Dcc","Y","P, unauthorized fishermen response","eligible",TRUE
+"2024-08-01T00:00:00Z",46.262,-124.26483,"20240822Mn",2024,"Humpback Whale","Pacific","WA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-09-01T00:00:00Z",32.478,-117.3833,"20240902Mn",2024,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-09-01T00:00:00Z",54.19477,-130.18452,"20240903Mn",2024,"Humpback Whale","Canada","BC","Alive","Fishery","Dungeness crab commercial, WA and other gear","Dcc","Y","F, DFO Canada response","outside_continuous_domain",FALSE
+"2024-09-01T00:00:00Z",32.59211,-117.18574,"20240905Mn",2024,"Humpback Whale","San Diego","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",36.656,-121.90173,"20240921Mn",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",36.767,-121.8418,"20240922Mn",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",37.843,-122.68426,"20240924Mn",2024,"Humpback Whale","Marin","CA","Alive","Fishery","Coonstripe shrimp","Cs","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",36.8976,-122.11483,"20240927Mn_1",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",36.665,-121.886665,"20240927Mn_2",2024,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2024-09-01T00:00:00Z",36.675,-121.85667,"20240928Mn",2024,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2024-10-01T00:00:00Z",37.52059,-122.51519,"20241009Mn",2024,"Humpback Whale","San Mateo","CA","Dead","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-10-01T00:00:00Z",36.78833,-121.8383,"20241011Mn",2024,"Humpback Whale","Monterey","CA","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","N","eligible",TRUE
+"2024-10-01T00:00:00Z",37.19383,-122.4572,"20241019Mn",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","P","eligible",TRUE
+"2024-10-01T00:00:00Z",36.623,-122.07683,"20241020Mn",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-10-01T00:00:00Z",36.6637,-121.9265,"20241022Mn",2024,"Humpback Whale","Monterey","CA","Alive","Unknown","Unidentified","Un","Y","N","eligible",TRUE
+"2024-10-01T00:00:00Z",34.03146,-119.18152,"20241028Mn",2024,"Humpback Whale","Ventura","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-11-01T00:00:00Z",34.3462,-119.6892,"20241122Mn",2024,"Humpback Whale","Santa Barbara","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-12-01T00:00:00Z",33.550396,-118.02637,"202412022Mn",2024,"Humpback Whale","Orange","CA","Alive","Unknown","Unidentified","Un","N","N","eligible",TRUE
+"2024-12-01T00:00:00Z",21.0355,-105.2735,"20241228Mn",2024,"Humpback Whale","Mexico","CA","Alive","Fishery","Dungeness crab commercial, state unknown","Dcc","N","N","outside_continuous_domain",FALSE

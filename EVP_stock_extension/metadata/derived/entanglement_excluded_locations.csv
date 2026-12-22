@@ -1,0 +1,20 @@
+"time","latitude","longitude","CaseID","Year","Common_Name","Report_County","State","Alive_Dead","Entanglement_Type","Entanglement_Fishery","Entanglement_Fishery_Code","Entanglement_Response","Entanglement_Removed","spatial_status","usable"
+"2015-03-01T00:00:00Z",23.05336,-109.51882,"20150323Mn",2015,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","N",NA,"outside_continuous_domain",FALSE
+"2016-06-01T00:00:00Z",48.8627,-125.3458,"20160612Mn_2",2016,"Humpback Whale","Canada","BC","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","F","outside_continuous_domain",FALSE
+"2016-11-01T00:00:00Z",22.85177,-109.9063,"20161126Mn",2016,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y","P","outside_continuous_domain",FALSE
+"2016-12-01T00:00:00Z",22.7086,-109.8712,"20161213Mn",2016,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y,unauthorized","N","outside_continuous_domain",FALSE
+"2017-01-01T00:00:00Z",21.522,-105.2859,"20170106Mn",2017,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab recreational, CA","Dcr","Y","F","outside_continuous_domain",FALSE
+"2017-10-01T00:00:00Z",48.64307,-123.221,"20171006Mn",2017,"Humpback Whale","San Juan","WA","Alive","Fishery","Net","Nt","N",NA,"outside_continuous_domain",FALSE
+"2017-12-01T00:00:00Z",20.722,-105.427,"20171229Mn",2017,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","N","outside_continuous_domain",FALSE
+"2018-07-01T00:00:00Z",23.22779,-106.45146,"20180718Mn",2018,"Humpback Whale","Mexico","MX","Dead","Fishery","Dungeness crab commercial, CA","Dcc","Dead","Dead","outside_continuous_domain",FALSE
+"2019-04-01T00:00:00Z",25.9286,-111.352,"20190414Mn",2019,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","F","outside_continuous_domain",FALSE
+"2021-06-01T00:00:00Z",22.6319,-109.9088,"20210609Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y- mexico","N","outside_continuous_domain",FALSE
+"2021-11-01T00:00:00Z",24.5413,-112.214,"20211129Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y","P","outside_continuous_domain",FALSE
+"2021-12-01T00:00:00Z",48.74216,-123.05583,"20211203Mn",2021,"Humpback Whale","San Juan","WA","Alive","Unidentified","Unidentified","Un","Y","N","outside_continuous_domain",FALSE
+"2021-12-01T00:00:00Z",21.02764,-105.9036,"20211207Mn",2021,"Humpback Whale","Mexico","Mx","Alive","Fishery","Dungeness crab commercial, WA","Dcc","N","N","outside_continuous_domain",FALSE
+"2022-02-01T00:00:00Z",22.751,-109.7978,"20220213Mn",2022,"Humpback Whale","MX","Mexico","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2022-12-01T00:00:00Z",20.6314,-105.44567,"20221205Mn",2022,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, WA","Dcc","Y","F","outside_continuous_domain",FALSE
+"2023-10-01T00:00:00Z",26.4466,-113.3883,"20231023Mn",2023,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, OR","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2023-12-01T00:00:00Z",20.61,-105.27,"20231220Mn",2023,"Humpback Whale","Mexico","MX","Alive","Fishery","Dungeness crab commercial, CA","Dcc","Y, unauthorized","P","outside_continuous_domain",FALSE
+"2024-09-01T00:00:00Z",54.19477,-130.18452,"20240903Mn",2024,"Humpback Whale","Canada","BC","Alive","Fishery","Dungeness crab commercial, WA and other gear","Dcc","Y","F, DFO Canada response","outside_continuous_domain",FALSE
+"2024-12-01T00:00:00Z",21.0355,-105.2735,"20241228Mn",2024,"Humpback Whale","Mexico","CA","Alive","Fishery","Dungeness crab commercial, state unknown","Dcc","N","N","outside_continuous_domain",FALSE

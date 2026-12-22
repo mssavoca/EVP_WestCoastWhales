@@ -1,0 +1,6 @@
+source('stock_model.R')
+dir.create('outputs_stock',showWarnings=FALSE)
+for(s in 1:3) saveRDS(run_stock(fixed=s),file.path('outputs_stock',paste0('sustained_',s,'.rds')))
+risk <- do.call(rbind,lapply(seq(0,.9,.02),function(q){z<-run_stock(p_env=q);data.frame(p_bad=q,stock=names(z),risk=vapply(z,function(x)x$risk,numeric(1)))}))
+write.csv(risk,'outputs_stock/risk.csv',row.names=FALSE)
+for(q in c(.1,.4,.6)) saveRDS(run_stock(p_env=q,spill=TRUE),file.path('outputs_stock',paste0('spill_',q,'.rds')))

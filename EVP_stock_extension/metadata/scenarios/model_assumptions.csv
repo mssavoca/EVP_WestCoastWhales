@@ -1,0 +1,11 @@
+item,setting,status_or_note
+population_update,"max(0,N+r*N*(1-N/K)-E-S-spill)",Savoca baseline; negative r behavior above K needs sensitivity
+growth_rate,annual realized growth = (N_next-N)/N when N>0,NA when N=0
+state_dependence,independent environmental and mortality states,Original coupled scenarios retained as comparison
+mortality_allocation,multinomial regional deaths across four stocks,Entanglements use pooled Curtis probabilities; strikes and spill unresolved
+productivity,r values are provisional logistic coefficients,Verify intrinsic versus realized growth before inference
+uncertainty,Curtis marginal uncertainty not yet propagated,Do not treat pooled probabilities as exact
+frequency_grid,cross environmental and mortality frequency grids independently,Proposed extension; coupled original uses shared state
+spill,500 regional deaths,Original applied 500 per population; revised allocation not yet specified
+outputs,annual realized growth; abundance; decline probability; recovery time; quasi-extinction risk,Recovery definition pending; quasi-extinction <= 10% N0
+reporting_domain,235 of 254 reports eligible; 19 excluded,Reports are not deaths; 2014-2024 pooled locations

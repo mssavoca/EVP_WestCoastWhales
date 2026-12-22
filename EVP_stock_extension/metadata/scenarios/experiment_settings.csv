@@ -1,0 +1,4 @@
+experiment,years,replicates,quasi_extinction_fraction_N0,spill_deaths,spill_year_min,spill_year_max,post_spill_followup_years,notes
+sustained,200,100,0.1,,,,,Cross 3 environmental states with 3 mortality states; original coupled diagonal retained
+stochastic_pva,200,10000,0.1,,,,,Independent annual environmental and mortality states; original coupled scenario retained
+acute_disturbance,200,10000,0.1,500.0,31.0,50.0,100.0,Paired counterfactual; regional spill total; geographic allocation pending

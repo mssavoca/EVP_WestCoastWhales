@@ -1,0 +1,5 @@
+stock,N0,K,r_good,r_typical,r_bad,project_population,source_status
+HI,9921.0,32101.0,0.09,0.01,-0.063,True,Savoca baseline; demographic provenance pending verification
+MX-COW,3477.0,32802.0,0.082,0.047,0.016,True,Savoca baseline; demographic provenance pending verification
+CASM,1496.0,4283.0,0.082,0.047,0.016,True,Savoca baseline; demographic provenance pending verification
+MX-NP,,,,,,False,Savoca baseline; demographic provenance pending verification

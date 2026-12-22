@@ -10,11 +10,13 @@
 # no positive sustainable equilibrium under those conditions.
 # ============================================================
 
+# ============================================================
+# CLEAN r x H SENSITIVITY SURFACE
+# ============================================================
+
 library(ggplot2)
 library(dplyr)
-library(tidyr)
 library(scales)
-library(metR)
 
 
 # ============================================================
@@ -23,130 +25,6 @@ library(metR)
 
 N0 <- 4973
 K  <- 6000
-
-years <- 0:200
-
-
-# ============================================================
-# r SENSITIVITY RANGE
-# ============================================================
-
-r_values <- seq(
-  0,
-  0.12,
-  by = 0.001
-)
-
-
-# ============================================================
-# ANTHROPOGENIC MORTALITY RANGE
-# ============================================================
-
-H_grid <- seq(
-  20,
-  200,
-  by = 2
-)
-
-
-# ============================================================
-# MODEL FUNCTION
-# ============================================================
-
-run_r_sensitivity <- function(
-    r_value,
-    H,
-    N0 = 4973,
-    K = 6000,
-    years = 0:200
-) {
-  
-  N <- numeric(
-    length(years)
-  )
-  
-  N[1] <- N0
-  
-  
-  for (t in 2:length(years)) {
-    
-    growth <-
-      r_value *
-      N[t - 1] *
-      (
-        1 -
-          N[t - 1] / K
-      )
-    
-    
-    N[t] <-
-      max(
-        0,
-        
-        N[t - 1] +
-          growth -
-          H
-      )
-  }
-  
-  
-  data.frame(
-    
-    r =
-      r_value,
-    
-    H =
-      H,
-    
-    final_population =
-      last(N)
-  )
-}
-
-
-# ============================================================
-# RUN ALL r x H COMBINATIONS
-# ============================================================
-
-surface_results <- expand_grid(
-  
-  r =
-    r_values,
-  
-  H =
-    H_grid
-  
-) %>%
-  
-  rowwise() %>%
-  
-  do(
-    
-    run_r_sensitivity(
-      
-      r_value =
-        .$r,
-      
-      H =
-        .$H,
-      
-      N0 =
-        N0,
-      
-      K =
-        K,
-      
-      years =
-        years
-    )
-  ) %>%
-  
-  ungroup()
-
-
-# ============================================================
-# POPULATION ISO-LINES
-# ============================================================
 
 iso_breaks <- c(
   500,
@@ -159,38 +37,191 @@ iso_breaks <- c(
 
 
 # ============================================================
+# CLEAN SURFACE DATA
+#
+# Make sure there is exactly ONE value for each r x H
+# combination.
+# ============================================================
+
+surface_plot_data <-
+  
+  surface_results %>%
+  
+  group_by(
+    r,
+    H
+  ) %>%
+  
+  summarise(
+    
+    final_population =
+      mean(
+        final_population,
+        na.rm = TRUE
+      ),
+    
+    .groups =
+      "drop"
+  ) %>%
+  
+  arrange(
+    H,
+    r
+  )
+
+
+# ============================================================
+# LABEL POSITIONS
+#
+# These are the locations where the labels will be placed.
+# They are intentionally spread across the figure.
+# ============================================================
+
+label_positions <- data.frame(
+  
+  population = iso_breaks,
+  
+  label_r = c(
+    0.035,   # 500
+    0.085,   # 1,000
+    0.045,   # 2,000
+    0.116,   # 3,000
+    0.115,   # 4,000
+    0.115    # 4,900
+  ),
+  
+  label_H = c(
+    80,     # 500
+    160,     # 1,000
+    95,      # 2,000
+    165,     # 3,000
+    135,     # 4,000
+    80       # 4,900
+  )
+)
+
+
+# ============================================================
+# FIND APPROXIMATE POINT ON EACH ISO-LINE
+#
+# We identify the modeled grid point closest to the desired
+# population level and close to the desired r value.
+#
+# This is only used for the short connector line.
+# ============================================================
+
+connector_points <-
+  
+  bind_rows(
+    
+    lapply(
+      
+      seq_along(iso_breaks),
+      
+      function(i) {
+        
+        this_population <-
+          iso_breaks[i]
+        
+        this_r <-
+          label_positions$label_r[i]
+        
+        surface_plot_data %>%
+          
+          mutate(
+            
+            population_distance =
+              abs(
+                final_population -
+                  this_population
+              ),
+            
+            r_distance =
+              abs(
+                r -
+                  this_r
+              )
+            
+          ) %>%
+          
+          arrange(
+            
+            population_distance,
+            r_distance
+            
+          ) %>%
+          
+          slice(1) %>%
+          
+          mutate(
+            
+            population =
+              this_population,
+            
+            label_r =
+              label_positions$label_r[i],
+            
+            label_H =
+              label_positions$label_H[i]
+          )
+      }
+    )
+  )
+
+
+# ============================================================
 # FIGURE
 # ============================================================
 
-p_r_surface <- ggplot(
+p_r_surface <-
   
-  surface_results,
+  ggplot(
+    
+    surface_plot_data,
+    
+    aes(
+      
+      x =
+        r,
+      
+      y =
+        H,
+      
+      fill =
+        final_population
+      
+    )
+    
+  ) +
   
-  aes(
-    x = r,
-    y = H,
-    fill = final_population
-  )
   
-) +
-  
-  
-  # ----------------------------------------------------------
+  # ==========================================================
 # POPULATION SURFACE
-# ----------------------------------------------------------
+# ==========================================================
 
 geom_tile() +
   
   
-  # ----------------------------------------------------------
+  # ==========================================================
 # POPULATION ISO-LINES
-# ----------------------------------------------------------
+#
+# IMPORTANT:
+# x, y AND z are explicitly supplied here.
+# ==========================================================
 
 geom_contour(
   
   aes(
+    
+    x =
+      r,
+    
+    y =
+      H,
+    
     z =
       final_population
+    
   ),
   
   breaks =
@@ -204,63 +235,180 @@ geom_contour(
 ) +
   
   
-  # ----------------------------------------------------------
-# LABEL ALL POPULATION ISO-LINES
-# ----------------------------------------------------------
+  # ==========================================================
+# CONNECTOR LINES
+# ==========================================================
 
-metR::geom_text_contour(
+geom_segment(
+  
+  data =
+    connector_points,
   
   aes(
-    z =
-      final_population
+    
+    x =
+      r,
+    
+    y =
+      H,
+    
+    xend =
+      label_r,
+    
+    yend =
+      label_H
+    
   ),
   
-  breaks =
-    iso_breaks,
+  inherit.aes =
+    FALSE,
   
-  stroke =
-    0.2,
+  color =
+    "grey20",
+  
+  linewidth =
+    0.35
+) +
+  
+  
+  # ==========================================================
+# ISO-LINE LABELS
+# ==========================================================
+
+geom_label(
+  
+  data =
+    label_positions,
+  
+  aes(
+    
+    x =
+      label_r,
+    
+    y =
+      label_H,
+    
+    label =
+      comma(
+        population
+      )
+    
+  ),
+  
+  inherit.aes =
+    FALSE,
   
   size =
-    3.6,
+    3.5,
+  
+  label.size =
+    0.25,
+  
+  fill =
+    alpha(
+      "white",
+      0.90
+    ),
   
   color =
     "grey15",
   
-  label.placer =
-    metR::label_placer_fraction(
-      frac =
-        0.65
+  label.padding =
+    unit(
+      0.12,
+      "lines"
     )
 ) +
   
   
-  # ----------------------------------------------------------
-# FILL COLORS
-#
-# Same general muted red -> neutral -> blue logic
-# as Figure 2.
-# ----------------------------------------------------------
+  # ==========================================================
+# COLLAPSE / EXTINCTION
+# ==========================================================
+
+annotate(
+  
+  "text",
+  
+  x =
+    0.012,
+  
+  y =
+    175,
+  
+  label =
+    "COLLAPSE /\nEXTINCTION",
+  
+  fontface =
+    "bold",
+  
+  size =
+    5.0,
+  
+  color =
+    "grey15",
+  
+  hjust =
+    0
+) +
+  
+  
+  # ==========================================================
+# PERSISTENCE
+# ==========================================================
+
+annotate(
+  
+  "text",
+  
+  x =
+    0.100,
+  
+  y =
+    53,
+  
+  label =
+    "PERSISTENCE",
+  
+  fontface =
+    "bold",
+  
+  size =
+    5.0,
+  
+  color =
+    "grey15",
+  
+  hjust =
+    0.5
+) +
+  
+  
+  # ==========================================================
+# COLOR SCALE
+# ==========================================================
 
 scale_fill_gradient2(
   
   low =
-    "#B75C5C",
+    "#B45F5F",
   
   mid =
-    "#C6C1C7",
+    "#B9A8AE",
   
   high =
-    "#5E83A3",
+    "#557A9B",
   
   midpoint =
-    3000,
+    2500,
   
   limits =
     c(
       0,
       6000
     ),
+  
+  oob =
+    scales::squish,
   
   breaks =
     c(
@@ -281,28 +429,24 @@ scale_fill_gradient2(
 ) +
   
   
-  # ----------------------------------------------------------
+  # ==========================================================
 # X AXIS
-# ----------------------------------------------------------
+# ==========================================================
 
 scale_x_continuous(
-  
-  limits =
-    c(
-      0,
-      0.12
-    ),
   
   breaks =
     seq(
       0,
       0.12,
-      by = 0.02
+      by =
+        0.02
     ),
   
   labels =
     number_format(
-      accuracy = 0.01
+      accuracy =
+        0.01
     ),
   
   expand =
@@ -316,23 +460,18 @@ scale_x_continuous(
 ) +
   
   
-  # ----------------------------------------------------------
+  # ==========================================================
 # Y AXIS
-# ----------------------------------------------------------
+# ==========================================================
 
 scale_y_continuous(
-  
-  limits =
-    c(
-      20,
-      200
-    ),
   
   breaks =
     seq(
       20,
       200,
-      by = 20
+      by =
+        20
     ),
   
   expand =
@@ -346,9 +485,32 @@ scale_y_continuous(
 ) +
   
   
-  # ----------------------------------------------------------
+  # ==========================================================
+# PLOT WINDOW
+# ==========================================================
+
+coord_cartesian(
+  
+  xlim =
+    c(
+      0,
+      0.12
+    ),
+  
+  ylim =
+    c(
+      20,
+      200
+    ),
+  
+  expand =
+    FALSE
+) +
+  
+  
+  # ==========================================================
 # LABELS
-# ----------------------------------------------------------
+# ==========================================================
 
 labs(
   
@@ -372,13 +534,15 @@ labs(
 ) +
   
   
-  # ----------------------------------------------------------
+  # ==========================================================
 # THEME
-# ----------------------------------------------------------
+# ==========================================================
 
 theme_classic(
+  
   base_size =
     13
+  
 ) +
   
   theme(
@@ -401,16 +565,12 @@ theme_classic(
       element_text(
         face =
           "bold"
-      ),
-    
-    legend.position =
-      "right"
+      )
   )
 
 
 # ============================================================
-# PRINT FIGURE
+# PRINT
 # ============================================================
 
 p_r_surface
-

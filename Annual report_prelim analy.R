@@ -10,7 +10,7 @@ library(scales)
 
 N0 <- 4973
 K <- 6000
-r <- 0.118
+r <- 0.047
 
 years <- 0:200
 
@@ -83,32 +83,49 @@ results %>%
 
 
 
-# FIGURE 1; scenarios of constant anthropogenic take----
+# ============================================================
+# FIGURE 1: COLORS FOR CONSTANT ANTHROPOGENIC TAKE
+#
+# Blue = final population >= N0
+# Red  = final population < N0
+# ============================================================
 
-# Blue: trajectories ending above N0
-# Red: trajectories ending below N0
-
-blue_cols <- colorRampPalette(
-  c("#08306B", "#9ECAE1")
-)(length(unique(
-  results$take[results$trajectory == "Population ultimately grows"]
-)))
-
-red_cols <- colorRampPalette(
-  c("#FCAE91", "#99000D")
-)(length(unique(
-  results$take[results$trajectory == "Population ultimately declines"]
-)))
-
-# Give each take scenario its own color
-take_colors <- c()
-
+# Classify take scenarios based on replacement at N0
 blue_takes <- takes[takes <= replacement_N0]
 red_takes  <- takes[takes > replacement_N0]
 
+
+# ============================================================
+# GENERATE EXACTLY THE RIGHT NUMBER OF COLORS
+# ============================================================
+
+blue_cols <- colorRampPalette(
+  c("#08306B", "#9ECAE1")
+)(length(blue_takes))
+
+red_cols <- colorRampPalette(
+  c("#FCAE91", "#99000D")
+)(length(red_takes))
+
+
+# ============================================================
+# ASSIGN COLORS TO TAKE SCENARIOS
+# ============================================================
+
 take_colors <- c(
-  setNames(blue_cols, blue_takes),
-  setNames(red_cols, red_takes)
+  setNames(blue_cols, as.character(blue_takes)),
+  setNames(red_cols, as.character(red_takes))
+)
+
+
+# ============================================================
+# CHECK
+# ============================================================
+
+print(take_colors)
+
+stopifnot(
+  length(take_colors) == length(takes)
 )
 
 

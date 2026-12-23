@@ -35,7 +35,7 @@ ObsCV <- 0.10  # CV for observation error of abundance estimates
 rho = 0.25     # temporal autocorrelation in env. conditions
 
 MeanK<-25000
-theta = 2   # logistic shape parameter
+theta = 2   # logistic shape parameter``
 
 LHz0 = log(.031)  # base log hazard: corresponds to survival rate of 0.97 as N -> 0, and lambda = 1.066
 B0 = .1            # base birth rate: realized birth rate as N -> 0 

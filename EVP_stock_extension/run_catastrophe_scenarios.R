@@ -1,6 +1,21 @@
-# Revision 1.1: exploratory acute mortality, paired chronic counterfactuals.
-run_catastrophe_scenarios <- function(n=1000L, seed=42L, horizons=c(10,25,50,75,100), outdir='outputs/catastrophe', plots=TRUE, plotdir=if(outdir=='outputs/catastrophe') 'plots/catastrophe' else file.path(outdir,'plots')) {
+# Revision 1.4: original catastrophe analysis plus optional full sensitivity workflow.
+run_catastrophe_scenarios <- function(n=1000L, seed=42L, horizons=c(10,25,50,75,100), outdir='outputs/catastrophe', plots=TRUE, plotdir=if(outdir=='outputs/catastrophe') 'plots/catastrophe' else file.path(outdir,'plots'),
+  sensitivity=FALSE, baseline=TRUE,
+  sensitivity_outdir=if(outdir=='outputs/catastrophe') 'outputs/sensitivity_R_registry' else file.path(outdir,'sensitivity_R_registry'),
+  sensitivity_plotdir=plotdir) {
   stopifnot(n>=1,n==as.integer(n),all(horizons>=1),all(horizons==as.integer(horizons)))
+  stopifnot(is.logical(sensitivity),length(sensitivity)==1L,!is.na(sensitivity),
+    is.logical(baseline),length(baseline)==1L,!is.na(baseline),baseline || sensitivity)
+  if(sensitivity && !file.exists("run_population_sensitivity.R"))
+    stop("Place run_population_sensitivity.R beside the catastrophe runner in EVP_stock_extension.")
+  run_sensitivity <- function() {
+    source("run_population_sensitivity.R",local=TRUE)
+    run_population_sensitivity(n=n,seed=seed,horizons=horizons,
+      outdir=sensitivity_outdir,plots=plots,plotdir=sensitivity_plotdir)
+  }
+  if(!baseline) {
+    return(invisible(list(sensitivity=run_sensitivity())))
+  }
   years <- max(horizons)
   read <- function(f) read.csv(file.path('metadata/scenarios',paste0(f,'.csv')),stringsAsFactors=FALSE)
   d <- read('stock_parameters'); m <- read('mortality_scenarios'); s <- read('sustained_scenarios'); cfg <- subset(read('experiment_settings'),experiment=='sustained')
@@ -58,5 +73,6 @@ run_catastrophe_scenarios <- function(n=1000L, seed=42L, horizons=c(10,25,50,75,
     source("plot_population_scenarios.R", local=TRUE)
     plot_catastrophe_scenarios(outdir,plotdir)
   }
+  if(sensitivity) out$sensitivity <- run_sensitivity()
   invisible(out)
 }
